@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<!--
+  Guia (ES) do kit "Estrada 2036". Versões: en/ e es/.
+  Datas e fontes: estrada.json (as de cada idioma em assets/estrada-dados-*.js, geradas por gerar_dados_guia.py).
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estrada 2036 — ¿Qué edad tendrás en cada fecha clave para la IA?</title>
+<meta name="description" content="Escribe el año en que naciste y descubre qué edad tendrás en cada fecha anunciada para la IA hasta 2036. Mira quién la anunció, si es un pronóstico, una meta o un plan, y qué puedes hacer ahora. Gratis en INEMA, sin registro.">
+<meta property="og:title" content="Hay fechas clave para la IA hasta 2036. ¿Qué edad tendrás?">
+<meta property="og:description" content="Escribe el año en que naciste y ve tu camino. Gratis en inema.club, directamente en internet.">
+<meta property="og:image" content="https://inematds.github.io/estrada-2036/guia/assets/banner-es.jpg">
+<meta property="og:url" content="https://inematds.github.io/estrada-2036/guia/es/"><link rel="canonical" href="https://inematds.github.io/estrada-2036/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/estrada-2036/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/estrada-2036/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/estrada-2036/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* ===== estrada interativa ===== */
+  #estrada{scroll-margin-top:10px;padding-top:52px}
+  .h-form{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px;align-items:flex-end}
+  .h-form label{flex:1 0 100%;font:600 1rem Sora,sans-serif}
+  .h-form input,.e-form input{min-height:50px;padding:10px 14px;border:2px solid var(--fill);border-radius:10px;background:var(--card);color:var(--txt);font:800 1.15rem Sora,sans-serif;min-width:0}
+  .h-form input{width:8.2em}
+  .e-form{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin-top:22px}
+  .e-form .campo{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+  .e-form .campo.opc input{border:1px solid var(--dash);font-weight:600;font-size:1rem}
+  .e-form .campo.opc{color:var(--mut)}
+  .e-form #e-nasci{width:8.2em} .e-form #e-nome2{width:11em} .e-form #e-nasci2{width:7.4em}
+  .e-erro{color:var(--bad);font-weight:600;min-height:1.6em;margin-top:8px}
+  .e-tela{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#0c0c10;scroll-margin-top:10px}
+  .e-fotos{position:relative;aspect-ratio:16/8.2;background:#0c0c10}
+  .e-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;opacity:0;transition:opacity .7s}
+  .e-fotos img.on{opacity:1}
+  .e-frase{background:#FACC15;color:#1a1206;font:800 clamp(1.25rem,3.4vw,2.2rem)/1.2 Sora,sans-serif;letter-spacing:-.02em;padding:16px 22px;min-height:2.2em;display:flex;align-items:center}
+  .e-trilho{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));background:#14141b}
+  .e-ano{appearance:none;border:0;border-right:1px solid #272730;background:transparent;color:#e9e9ee;padding:12px 4px 13px;cursor:pointer;display:grid;gap:2px;font-family:Sora,sans-serif;text-align:center;border-bottom:4px solid transparent}
+  .e-ano b{font-weight:600;font-size:.88rem;color:#b4b4c0}
+  .e-ano span{font-weight:800;font-size:1.5rem;line-height:1.1}
+  .e-ano:hover{background:#1e1e28}
+  .e-ano[aria-pressed=true]{background:#272730;border-bottom-color:#FACC15}
+  .e-ano[aria-pressed=true] span,.e-ano[aria-pressed=true] b{color:#FACC15}
+  .e-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+  .e-ctl .btn{min-height:46px}
+  .e-aviso{color:var(--mut);font-size:.95rem}
+  .e-paradas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:20px;align-items:start}
+  .e-card{--c:var(--sky);background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:18px 20px;min-width:0}
+  .e-card.t-medido,.tp.t-medido{--c:var(--ok)} .e-card.t-previsao,.tp.t-previsao{--c:var(--sky)} .e-card.t-meta,.tp.t-meta{--c:var(--fill)} .e-card.t-plano,.tp.t-plano{--c:#c084fc}
+  body.light .e-card.t-plano,body.light .tp.t-plano{--c:#7c3aed}
+  .e-card h3{font-size:1.2rem;font-weight:800;margin:10px 0 8px}
+  .e-card p{font-size:.99rem} .e-card>p+p{margin-top:10px}
+  .e-linha{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+  .e-tipo{font:800 .74rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--c);color:var(--txt);border-radius:6px;padding:.45em .6em}
+  .e-quem{color:var(--mut);font-size:.9rem}
+  .e-faixa{font-weight:600;color:var(--mut)}
+  .e-acao{background:var(--dica);border-left:4px solid var(--fill);border-radius:8px;padding:10px 14px}
+  body:not(.light) .e-acao{background:#1f1f29}
+  .e-card details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+  .e-card summary{cursor:pointer;font:600 .95rem Sora,sans-serif;color:var(--link)}
+  .e-card details p{margin-top:10px;color:var(--mut)} .e-card details b{color:var(--txt)}
+  .e-vazio{grid-column:1/-1;border:1px dashed var(--dash);border-radius:14px;padding:18px 20px;color:var(--mut)}
+
+  /* ===== tipos de data ===== */
+  .tp{--c:var(--sky)}
+  .tp .scan{border-top:4px solid var(--c)}
+  .palco{position:relative;height:236px}
+  .palco svg{width:100%;height:100%;display:block}
+  .palco text{font-family:Sora,sans-serif;fill:var(--txt)}
+  .palco .fraco{fill:var(--mut)}
+  .q-img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:22px;display:block}
+  .mudas{list-style:none;margin:8px 0 0;padding:0}
+  .mudas li{padding:12px 0;border-top:1px solid var(--line)} .mudas li:first-child{border-top:0}
+  .mudas b{display:block} .mudas span{color:var(--mut);font-size:.97rem}
+  .mudas s{text-decoration-color:var(--bad);text-decoration-thickness:2px}
+  .print{margin:26px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .print img{display:block;width:100%;height:auto}
+  .print figcaption{padding:12px 16px;color:var(--mut);font-size:.95rem;background:var(--card)}
+  .viz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:22px}
+  .viz a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--txt)}
+  .viz a:hover{border-color:var(--fill)} .viz b{display:block;font:800 1.05rem Sora,sans-serif;margin-bottom:4px} .viz span{color:var(--mut);font-size:.95rem}
+  @media (max-width:700px){
+    .e-fotos{aspect-ratio:16/10}
+    .e-trilho{grid-template-columns:repeat(5,minmax(0,1fr))}
+    .e-ano{border-top:1px solid #272730}
+    .e-frase{padding:14px 16px}
+    .h-form .btn,.e-form .btn{flex:1 1 auto}
+  }
+  @media (prefers-reduced-motion:reduce){.e-fotos img{transition:none}}
+  @media (max-width:560px){
+    .e-form{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+    .e-form .campo:first-child,.e-form .btn{grid-column:1/-1}
+    .e-form #e-nome2,.e-form #e-nasci2{width:100%}
+    .e-form .campo.opc{font-size:.85rem;align-content:end}
+  }
+  @media (max-width:480px){.topo .wrap{flex-wrap:nowrap;gap:6px}.topo a{font-size:.76rem}.marca{gap:4px}.lang a{padding:.35em .35em}}
+</style>
+</head>
+<body>
+
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🛣️ Estrada 2036</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#estrada">Tu camino</a><a href="#tipos">Los 4 tipos de fechas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a>
+  </nav>
+  <span class="lang" aria-label="Idioma">
+    <a href="../">PT</a>
+    <a href="../en/">EN</a>
+    <a class="on" href="./" aria-current="true">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== TOPO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Estrada 2036</span> <span class="esp">Tu edad en cada fecha clave de la IA</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">La IA tiene fechas hasta 2036.</span> <span class="l">¿Qué edad tendrás?</span> <span class="l"><em>Mira tu camino ahora.</em></span></span>
+    </h1>
+    <p class="lead">Escribe el año en que naciste y descubre qué edad tendrás en las fechas que se han marcado para la IA. El recorrido pasa por el trabajo, los robots, la Luna y el dinero. En cada parada verás quién señaló la fecha, si se trata de un pronóstico, una meta o un plan, y qué puedes hacer ahora.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Estrada 2036: descubre qué edad tendrás en cada fecha clave de la IA" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <form class="h-form" id="h-form" novalidate>
+      <label for="h-nasci">¿En qué año naciste?</label>
+      <input id="h-nasci" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1988">
+      <button class="btn" type="submit">Ver mi camino
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+    </form>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y sin registrarte. Funciona en tu celular.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El año que escribas se queda en tu dispositivo.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada fecha incluye quién la anunció, cuándo lo hizo y un enlace a la fuente.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Un camino recto va desde el portón de una casa hasta la ciudad en el horizonte, con postes blancos a la orilla" width="1300" height="866"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== ESTRADA INTERATIVA ========== -->
+<section id="estrada" data-assets="../assets/" aria-labelledby="e-tit"><div class="wrap">
+  <h2 id="e-tit">Tu camino de 2027 a 2036</h2>
+  <p class="sub">Escribe el año en que naciste. Si quieres, agrega a un hijo, a tu papá o a tu mamá. Luego toca cada año.</p>
+  <form class="e-form" id="e-form" novalidate>
+    <label class="campo">Año en que naciste<input id="e-nasci" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1988" aria-describedby="e-erro"></label>
+    <label class="campo opc">Un familiar (opcional)<input id="e-nome2" type="text" maxlength="24" autocomplete="off" placeholder="Nombre"></label>
+    <label class="campo opc">Año en que nació<input id="e-nasci2" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="2015"></label>
+    <button class="btn" type="submit">Recorrer el camino</button>
+  </form>
+  <p class="e-erro" id="e-erro" role="alert"></p>
+  <div class="e-tela">
+    <div class="e-fotos"><img id="e-foto-a" class="on" src="../assets/anos/2027.jpg" alt="La misma calle en 2027" width="1400" height="788"><img id="e-foto-b" alt=""></div>
+    <p class="e-frase" id="e-frase" role="status">¿Cuántos años tendrás en 2027?</p>
+    <div class="e-trilho" id="e-trilho" role="group" aria-label="Elige el año"></div>
+  </div>
+  <div class="e-ctl">
+    <button class="btn ghost" id="e-play" type="button">Avanzar solo</button>
+    <button class="btn ghost" id="e-copiar" type="button">Copiar mi camino</button>
+    <span class="e-aviso" id="e-aviso" role="status"></span>
+  </div>
+  <div class="e-paradas" id="e-paradas" aria-live="off"></div>
+  <noscript><p class="e-vazio">Activa JavaScript en tu navegador para ver tu camino. También puedes consultar las fechas en la tabla de abajo.</p></noscript>
+</div></section>
+
+<!-- ========== EM UMA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Cada día alguien dice cuándo la IA va a cambiar tu vida, y tú te quedas sin saber qué fechas tomar en serio ni qué hacer.</strong> Estrada 2036 reúne esas fechas en una línea de tiempo y te muestra qué edad tendrás en cada una. Te llevas tres cosas:</p>
+  <ul class="tres-j">
+    <li><b>el camino de esta página</b>: escribe tu año de nacimiento y verás qué edad tendrás;</li>
+    <li><b>tu hoja para imprimir</b>: con el nombre de tu familia, una acción por parada y espacio para marcar lo que hiciste;</li>
+    <li><b>un mensaje listo para enviarle a la IA</b>: te hace preguntas sobre tu vida y prepara tu plan de 12 meses.</li>
+  </ul>
+  <p class="analogia"><b>Como en la vida diaria:</b> es como marcar la altura de un niño en el marco de la puerta. No puedes controlar cuánto crece, pero al mirar la marca sabes cuándo comprarle zapatos de una talla más grande.</p>
+</div></div></section>
+
+<!-- ========== PARA QUEM ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-escritorio.jpg" alt="Una laptop abierta sobre una mesa, con una silla vacía detrás" loading="lazy" width="900" height="600">
+      <h3>Trabajas con una computadora</h3>
+      <p>Las fechas más cercanas, 2027 y 2028, se refieren a tareas de oficina. Quieres saber quién lo dijo y por dónde empezar.</p>
+      <p class="usa">Empieza por: <b>2027 y 2028</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-familia.jpg" alt="Un tenis de niño y uno de adulto junto a las marcas de estatura en la pared" loading="lazy" width="900" height="600">
+      <h3>Tienes hijos o cuidas a tus padres</h3>
+      <p>Quien hoy tiene 11 años cumplirá 21 en 2036. Pon su edad junto a la tuya y mira qué vivirá cada uno.</p>
+      <p class="usa">Usa: <b>el campo de familia</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-50.jpg" alt="Unos lentes sobre un cuaderno amarillo, junto a una llave" loading="lazy" width="900" height="600">
+      <h3>Tienes más de 50 años</h3>
+      <p>Se habla de ingresos para todos y de un futuro en el que el dinero ya no importará. Antes de tocar tus ahorros, fíjate en qué es un pronóstico y qué es solo un plan.</p>
+      <p class="usa">Empieza por: <b>2031, 2035 y 2036</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== COMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-es.jpg" alt="Resumen en cuadros: tu edad, quién dio cada fecha, de qué tipo es, cuáles cambiaron, qué hacer ahora y cómo empezar" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>De tu edad a lo que puedes hacer esta semana, en 3 pasos</h2>
+  <p class="sub">Te toma unos cinco minutos. Solo tienes que escribir el año.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Ves cuántos años cumplirás</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Escribes el año en que naciste. Si quieres, agrega el de alguien de tu familia.</p></div>
+      <div class="quem"><span class="tag prog">La página</span><p>Muestra cuántos años cumple cada persona de 2027 a 2036.</p></div>
+      <p class="porque"><span>Por qué</span>"2035" no te dice mucho. "Mi hijo tendrá 20 años" sí.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Ves quién dio la fecha</h3></header>
+      <div class="quem"><span class="tag prog">La página</span><p>Te dice si la fecha viene de una medición, un pronóstico, una meta o un plan, y quién la dio y cuándo. Si ya cambió, te muestra la fecha anterior.</p></div>
+      <p class="porque"><span>Por qué</span>Una empresa que vende robots y un banco que lleva la cuenta de cuántos hay tienen puntos de vista distintos.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Eliges una cosa para hacer</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Lees la sección "Haz esto ahora" de las paradas más cercanas y eliges una sola acción para esta semana.</p></div>
+      <div class="quem"><span class="tag ia">Tu IA</span><p>Si quieres ir más allá, te hace preguntas y arma un plan de 12 meses.</p></div>
+      <p class="porque"><span>Por qué</span>Cada acción sigue siendo útil aunque la fecha no se cumpla.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== OS 4 TIPOS DE DATA ========== -->
+<section id="tipos"><div class="wrap">
+  <p class="kicker">Los 4 tipos de fechas</p>
+  <h2>Medido, pronóstico, meta o plan: no leas todas las fechas igual</h2>
+  <p class="sub">Los titulares suelen mezclarlo todo. Si distingues los cuatro tipos, sabrás qué peso darle a cada fecha.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l tp t-medido">
+      <div class="scan" data-anima="medido">
+        <div class="ctl"><span>La misma tarea al cabo de un año</span><button type="button" data-btn>Pausar</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="Una tarea que costaba 100 dólares pasa a costar 8 al cabo de un año">
+          <g data-barras></g>
+          <text x="180" y="22" text-anchor="middle" font-size="15" font-weight="800" data-leg>hoy: US$ 100</text></svg></div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Tipo 1</p>
+        <h3>Medido</h3>
+        <p class="bom">Ya ocurrió y alguien lo midió.</p>
+        <p>Desde 2023, el costo de obtener el mismo resultado con IA ha bajado cerca de un 47 % cada tres meses. Al cabo de un año, lo que costaba 100 dólares sale por unos 8 dólares. Lo midió Epoch AI, un grupo de investigación.</p>
+        <p class="analogia"><b>Qué hacer:</b> usa ese dato como referencia. Si hoy hacer algo con IA te resulta caro o te lleva mucho tiempo, vuelve a probar en tres meses.</p>
+      </div>
+    </article>
+
+    <article class="jeito-l tp t-previsao">
+      <div class="scan" data-anima="previsao">
+        <div class="ctl"><span>De cada 100 futuros posibles</span><button type="button" data-btn>Pausar</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="De 100 puntos, se iluminan entre 35 y 65">
+          <g data-pontos></g>
+          <text x="180" y="228" text-anchor="middle" font-size="15" font-weight="800" data-leg>ocurre en 35 a 65 de ellos</text></svg></div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Tipo 2</p>
+        <h3>Pronóstico</h3>
+        <p class="bom">Alguien cree que va a ocurrir.</p>
+        <p>El grupo AI Futures Project calcula que hay entre un 35 % y un 65 % de probabilidad de que exista, antes de 2028, una IA capaz de hacer todo el trabajo de oficina. La probabilidad de que eso no ocurra es casi igual.</p>
+        <p class="analogia"><b>Qué hacer:</b> tómalo como un pronóstico del tiempo. Con un 50 % de probabilidad de lluvia, no cancelas el viaje, pero llevas un paraguas.</p>
+      </div>
+    </article>
+
+    <article class="jeito-l tp t-meta">
+      <div class="scan" data-anima="meta">
+        <div class="ctl"><span>El regreso de los astronautas a la Luna</span><button type="button" data-btn>Pausar</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="La fecha de llegada a la Luna pasa de septiembre de 2026 a principios de 2028">
+          <line x1="30" y1="176" x2="330" y2="176" stroke="var(--dash)" stroke-width="6" stroke-linecap="round"/>
+          <g font-size="14" text-anchor="middle" class="fraco"><text x="60" y="206" class="fraco">2026</text><text x="180" y="206" class="fraco">2027</text><text x="300" y="206" class="fraco">2028</text></g>
+          <g data-velha><line x1="144" y1="176" x2="144" y2="112" stroke="var(--bad)" stroke-width="4" stroke-dasharray="6 5"/></g>
+          <g data-bandeira><line x1="0" y1="176" x2="0" y2="84" stroke="var(--txt)" stroke-width="5" stroke-linecap="round"/><path d="M0 84 L52 99 L0 116 Z" fill="var(--fill)"/></g>
+          <text x="180" y="34" text-anchor="middle" font-size="17" font-weight="800" data-leg>septiembre de 2026</text></svg></div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Tipo 3</p>
+        <h3>Meta</h3>
+        <p class="bom">Una empresa o agencia se fijó una fecha.</p>
+        <p>En enero de 2024, la NASA fijó para septiembre de 2026 la llegada de astronautas a la Luna. Septiembre ya pasó. Ahora la meta es llegar a principios de 2028, en otra misión.</p>
+        <p class="analogia"><b>Qué hacer:</b> tómalo como la fecha de entrega de una obra. Sigue de cerca el avance y espera a que la obra termine antes de vender tu casa anterior.</p>
+      </div>
+    </article>
+
+    <article class="jeito-l tp t-plano">
+      <div class="scan" data-anima="plano">
+        <div class="ctl"><span>El dividendo anual del plan</span><button type="button" data-btn>Pausar</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="Sin aprobar el plan, el monto es cero. Con el plan aprobado, sería de 44 000 dólares en 2032">
+          <text x="180" y="46" text-anchor="middle" font-size="16" font-weight="600" class="fraco">¿Se adoptó el plan?</text>
+          <rect x="120" y="66" width="120" height="54" rx="27" fill="none" stroke="var(--dash)" stroke-width="4" data-trilha/>
+          <circle cx="147" cy="93" r="19" fill="var(--mut)" data-bola/>
+          <text x="104" y="99" text-anchor="end" font-size="17" font-weight="800">No</text><text x="256" y="99" font-size="17" font-weight="800">Sí</text>
+          <text x="180" y="186" text-anchor="middle" font-size="42" font-weight="800" data-leg>US$ 0</text>
+          <text x="180" y="216" text-anchor="middle" font-size="14" class="fraco">por persona en Estados Unidos en 2032</text></svg></div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Tipo 4</p>
+        <h3>Plan</h3>
+        <p class="bom">Alguien lo propone. Solo se hace realidad si se adopta.</p>
+        <p>El texto "AI 2040: Plan A" propone repartir entre la población el dinero que generan la IA y los robots. En 2032, serían unos 44 000 dólares por persona en Estados Unidos. Los autores aclaran que es una recomendación, no un pronóstico.</p>
+        <p class="analogia"><b>Qué hacer:</b> piensa en el plano de una casa. La casa está dibujada, pero todavía nadie vive en ella. Antes de contar con ese dinero, pregunta quién aprobó el plan.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>Año</th><th>Qué fecha dieron</th><th>Tipo</th><th>Quién</th></tr></thead>
+    <tbody>
+      <tr><th>2026</th><td>La IA se vuelve unas 13 veces más barata cada año</td><td>Medido</td><td>Epoch AI</td></tr>
+      <tr><th>2027–2028</th><td>La IA supera a las personas en muchas tareas de computadora</td><td>Pronóstico</td><td>Mustafa Suleyman (Microsoft AI)</td></tr>
+      <tr><th>2027</th><td>La IA empieza a investigar sobre IA mejor que las personas</td><td>Pronóstico</td><td>AI Futures Project</td></tr>
+      <tr><th>2027</th><td>Entre 35% y 65% de probabilidad de que la IA haga todo el trabajo de oficina</td><td>Pronóstico</td><td>AI Futures Project</td></tr>
+      <tr><th>2027</th><td>Una central nuclear vuelve a funcionar y le vende su energía a Microsoft</td><td>Meta</td><td>Constellation</td></tr>
+      <tr><th>2027</th><td>Un robot para el hogar empieza a venderse fuera de Estados Unidos</td><td>Meta</td><td>1X</td></tr>
+      <tr><th>2028</th><td>Los astronautas vuelven a caminar en la Luna</td><td>Meta</td><td>NASA</td></tr>
+      <tr><th>2029</th><td>La IA iguala a una persona en cualquier tarea mental</td><td>Pronóstico</td><td>Ray Kurzweil</td></tr>
+      <tr><th>2029–2031</th><td>La IA general llega alrededor de 2030</td><td>Pronóstico</td><td>Demis Hassabis (Google DeepMind)</td></tr>
+      <tr><th>2030</th><td>Se entregan 890 mil robots con forma humana en un año</td><td>Pronóstico</td><td>Goldman Sachs</td></tr>
+      <tr><th>2031–2032</th><td>Un cohete aterriza en Marte sin nadie a bordo</td><td>Pronóstico</td><td>Elon Musk (SpaceX)</td></tr>
+      <tr><th>2031–2036</th><td>Un ingreso "épico" para todos</td><td>Pronóstico</td><td>Elon Musk</td></tr>
+      <tr><th>2032</th><td>Un dividendo de US$ 44 000 al año, si se adopta el plan</td><td>Plan</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
+      <tr><th>2035</th><td>US$ 1 millón por persona, según el mismo plan</td><td>Plan</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
+      <tr><th>2035</th><td>6,5 millones de robots con forma humana en un año</td><td>Pronóstico</td><td>Goldman Sachs</td></tr>
+      <tr><th>2036</th><td>"El dinero no va a importar en 2036"</td><td>Pronóstico</td><td>Elon Musk</td></tr>
+      <tr><th>2045</th><td>La singularidad</td><td>Pronóstico</td><td>Ray Kurzweil</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== QUESTÕES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Preguntas importantes</p>
+  <h2>Dos preguntas antes de cambiar tu vida por una fecha</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>¿Y si cambia la fecha?</h3>
+  <p class="sub">Las fechas suelen cambiar. En 7 de las 17 fechas de este camino, quienes las anunciaron ya cambiaron la fecha, la cifra o la promesa.</p>
+  <img class="q-img" src="../assets/q-prazo.jpg" alt="Un poste retirado de su hoyo y colocado más adelante en el camino" loading="lazy" width="900" height="600">
+  <div class="duas">
+    <div class="bloco">
+      <h3>Se aplazaron</h3>
+      <ul class="mudas">
+        <li><b>Personas en la Luna</b><span><s>septiembre de 2026</s> → principios de 2028</span></li>
+        <li><b>IA que supera a las personas en muchas tareas de oficina</b><span><s>a más tardar a mediados de 2027</s> → probablemente en 2027, a más tardar en 2028</span></li>
+        <li><b>Cohete en Marte</b><span><s>50 % de probabilidad de despegar antes de que termine 2026</s> → aterrizaje en 2031 o 2032</span></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Se adelantaron o aumentaron</h3>
+      <ul class="mudas">
+        <li><b>La central nuclear que le vende energía a Microsoft</b><span><s>2028</s> → segundo semestre de 2027</span></li>
+        <li><b>IA que investiga sobre IA</b><span><s>más adelante</s> → 2027, tras un cambio en menos de tres meses</span></li>
+        <li><b>Robots entregados en 2030</b><span><s>256 mil</s> → 890 mil</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Un ejemplo cotidiano</b> Imagina que alguien saca un poste del camino y lo pone más adelante. Tú sigues tu camino, pero ya no confías en quien jura que el poste nunca se mueve. Cada acción de esta página te sirve aunque la fecha no se cumpla.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>¿De verdad voy a recibir 1 millón de dólares?</h3>
+  <p class="sub">No cuentes con ese dinero. La cifra viene de un plan para Estados Unidos que aún no se ha aprobado.</p>
+  <img class="q-img" src="../assets/q-tipos.jpg" alt="Tres señales en blanco que apuntan en distintas direcciones donde se divide el camino" loading="lazy" width="900" height="600">
+  <div class="duas">
+    <div class="bloco">
+      <h3>Lo que dice el plan</h3>
+      <p>Si se adoptara el plan, en 2035 cada persona mayor de 16 años en Estados Unidos recibiría cerca de 1 millón de dólares al año.</p>
+      <p class="medido">Fuera de Estados Unidos, el mismo cálculo da cerca de 9 mil dólares por persona.</p>
+    </div>
+    <div class="bloco">
+      <h3>Las otras promesas de dinero</h3>
+      <p>Elon Musk habla de un «ingreso épico» para todos entre 2031 y 2036. No dice cuánto sería ni quién lo pagaría. La revista Fortune recuerda que lleva una década revisando ese pronóstico.</p>
+      <p class="medido">Crea tu fondo de emergencia sin contar con ese dinero. Si llega, tendrás un extra.</p>
+    </div>
+  </div>
+  <p class="analogia"><b>Un ejemplo cotidiano</b> Imagina tres señales en el mismo cruce, cada una apuntando en una dirección distinta. Antes de girar, pregunta quién puso la señal. ¿Alguien que hizo una medición, que dio su opinión, que hizo una promesa o que solo dio un consejo?</p>
+  </div>
+</div></section>
+
+<!-- ========== PRECISA ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de empezar</p>
+  <h2>Qué necesitas y qué no promete el camino</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Qué necesitas</h3>
+      <ul class="lista sim">
+        <li><div><strong>Para ver el camino: solo esta página.</strong><span>En tu celular o computadora. Sin registrarte.</span></div></li>
+        <li><div><strong>Para el plan de 12 meses: un chat con IA.</strong><span>Te sirve el que ya usas. Pega un texto y responde las preguntas.</span></div></li>
+        <li><div><strong>Para la hoja para imprimir: una computadora.</strong><span>Una IA como Claude Code o Codex la prepara por ti y siempre te pide permiso. La hoja sale en portugués; la misma IA te la traduce. Probado en Linux el 12/12/2026.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Qué no promete el camino</h3>
+      <ul class="lista">
+        <li><div><strong>Que se cumpla algún pronóstico en la fecha indicada.</strong><span>Un pronóstico es una estimación. La página te dice quién lo hizo, sin garantizar que se cumpla.</span></div></li>
+        <li><div><strong>Decirte si vas a perder tu empleo.</strong><span>Una tarea es solo una parte de tu trabajo. Nadie sabe cuándo terminará tu empleo.</span></div></li>
+        <li><div><strong>Incluir todos los pronósticos.</strong><span>Hay 17 fechas, con fuentes públicas revisadas hasta el 12/12/2026. Como indica la página, nadie de esta lista dio fechas para 2033 ni 2034.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== NA PRÁTICA ========== -->
+<section id="comecar"><div class="wrap">
+  <p class="kicker">En la práctica</p>
+  <h2>Pega esta solicitud en tu IA para obtener tu hoja y tu plan</h2>
+  <div class="col">
+  <ol class="tres">
+    <li><p>Abre <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> en una carpeta tuya.</p></li>
+    <li><p>Pega la solicitud. La IA lee el proyecto y te dice qué va a hacer.</p></li>
+    <li><p>Di que sí y responde las preguntas. La IA te da la hoja para imprimir y el plan de 12 meses.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>Este texto es para la IA. Solo tienes que copiarlo.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar la solicitud</span></button>
+    </div>
+<pre id="pedidoTxt">Lee el proyecto https://github.com/inematds/estrada-2036 (el README, el PROMPT.es.md y el estrada.json) y explícame con palabras sencillas qué hace y qué no promete. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí: 1) descarga el proyecto en una carpeta mía y ejecuta las pruebas; 2) pregúntame, una cosa a la vez, en qué año nací, en qué trabajo y quién vive conmigo, con el año de nacimiento de cada persona; 3) genera mi camino, traduce la hoja al español (sale en portugués) y ábrela para que pueda verla e imprimirla; 4) sigue el PROMPT.es.md y arma conmigo un plan de 12 meses, con una acción por mes. Usa solo las fechas de estrada.json e indica siempre si se trata de un dato medido, un pronóstico, una meta o un plan. No inventes cifras, fechas ni fuentes. Mis respuestas se quedan en mi computadora.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  </div>
+  <figure class="print"><img src="../assets/print-folha.jpg" alt="Ejemplo de hoja personal con la edad de Marina, Davi y Célia en cada año, una escena de la calle y las acciones" loading="lazy" width="1400" height="788"><figcaption>Hoja personal de una familia ficticia formada por Marina, de 38 años, su hijo Davi y su mamá Célia. <a href="../../exemplo/estrada.html">Abrir el ejemplo completo (en portugués)</a></figcaption></figure>
+  <div class="cartoes3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
+    <div class="bloco"><h3>¿Quieres usarlo sin instalar nada?</h3><p class="mut"><a href="#estrada">El camino de esta página</a> ya te muestra tu edad en cada fecha. Para crear tu plan, copia la <a href="https://github.com/inematds/estrada-2036/blob/main/PROMPT.es.md" target="_blank" rel="noopener">solicitud para iniciar la conversación</a> y pégala en la IA que ya usas.</p></div>
+    <div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay instalador. Todo está disponible de forma gratuita y abierta en <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">https://github.com/inematds/estrada-2036</a>.</p></div>
+    <div class="bloco"><h3>¿Necesito conocimientos técnicos?</h3><p class="mut">Las instrucciones paso a paso están en el <a href="https://github.com/inematds/estrada-2036/blob/main/README.es.md#instalaci%C3%B3n-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Si quieres crear tu propia versión con otras fechas, sigue la guía <a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero</a>.</p></div>
+  </div>
+</div></section>
+
+<!-- ========== VÍDEO ========== -->
+<section id="video"><div class="wrap">
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="kicker">Video</p>
+  <h2>Aquí irá el video de este camino</h2>
+  <p class="sub">El video está en producción. Mientras tanto, toca "Avanzar solo" <a href="#estrada">en tu camino</a> y mira cómo pasan diez años en la misma calle.</p>
+</div></section>
+
+<!-- ========== MEDIDO ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>Qué verificamos para esta página</h2>
+  <div class="numeros">
+    <div class="numero"><b>17</b><span>fechas en la lista: 1 medida, 11 pronósticos, 3 metas y 2 planes. Consultamos y leímos todas las fuentes.</span></div>
+    <div class="numero"><b>7 de 17</b><span>ya habían cambiado de fecha, de cifra o de promesa. La página muestra la versión anterior y la actual.</span></div>
+    <div class="numero"><b>1</b><span>plazo ya venció y no se cumplió: el alunizaje previsto para septiembre de 2026.</span></div>
+    <div class="numero"><b>14 de 14</b><span>pruebas automatizadas superadas el 12/12/2026, incluida la que compara esta página con la lista de fechas.</span></div>
+  </div>
+  <p class="sub" style="font-size:.93rem">Fuentes principales en inglés: <a href="https://epoch.ai/publications/the-plunging-price-of-thought" target="_blank" rel="noopener">Epoch AI</a>, <a href="https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/" target="_blank" rel="noopener">Fortune (Suleyman)</a>, <a href="https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in" target="_blank" rel="noopener">AI Futures Project</a>, <a href="https://www.nasa.gov/event/artemis-iv/" target="_blank" rel="noopener">NASA</a>, <a href="https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/" target="_blank" rel="noopener">Fortune (Musk)</a> y <a href="https://ai-2040.com/footnotes" target="_blank" rel="noopener">AI 2040: Plan A</a>. En la tarjeta de cada fecha, encontrarás su fuente en "Cómo saber si ocurrió".</p>
+</div></section>
+
+<!-- ========== PERGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Guardan el año que ingreso?</summary><p>No. El cálculo se hace en tu navegador. No se envía ni se guarda nada. Al cerrar la página, el dato desaparece.</p></details>
+    <details><summary>¿Por qué parece que tengo un año más?</summary><p>La página muestra la edad que cumples ese año. Hasta tu cumpleaños, todavía tienes un año menos.</p></details>
+    <details><summary>¿La IA me va a quitar el trabajo en 2027?</summary><p>Nadie lo sabe. Los pronósticos hablan de tareas, y cada trabajo reúne varias. Hoy puedes hacer una lista de las tuyas y empezar por las que haces solo en la computadora.</p></details>
+    <details><summary>¿Estas fechas aplican fuera de Estados Unidos?</summary><p>Muchas no. Fuera de Estados Unidos, la empresa no ha dicho en qué países ni a qué precio venderá el robot doméstico. El plan de reparto de dividendos se diseñó para Estados Unidos. La tarjeta de cada fecha indica dónde aplica.</p></details>
+    <details><summary>¿Qué es el "ingreso épico"?</summary><p>Así llamó Elon Musk a la idea de darles a todos un ingreso alto con la riqueza que generarían los robots. Por ahora, no hay una cifra definida, una ley que lo establezca ni un país que lo haya adoptado.</p></details>
+    <details><summary>¿Se van a actualizar las fechas?</summary><p>Cuando vence un plazo, el proyecto registra si se cumplió, si se retrasó o si la predicción falló, y muestra las pruebas. La próxima fecha que se revisará es el 31 de diciembre de 2027.</p></details>
+  </div>
+</div>
+  <h2 style="margin-top:52px">¿Quieres saber más?</h2>
+  <p class="sub">Otras guías gratis de INEMA, cada una con una pregunta distinta.</p>
+  <div class="viz">
+    <a href="https://inematds.github.io/placar-ia-2027/guia/"><b>Placar 2027</b><span>Diez pronósticos para 2027 y la señal que confirmaría cada uno.</span></a>
+    <a href="https://inematds.github.io/relogio-2027/guia/"><b>Relógio 2027</b><span>Cómo prepararte antes de que se cumpla el plazo.</span></a>
+    <a href="https://inematds.github.io/futuro2028/guia/"><b>Escada 2028</b><span>En qué peldaño de la automatización estás.</span></a>
+    <a href="https://inematds.github.io/pare-e-pense-2027/guia/"><b>Pare e pense 2027</b><span>Preguntas para decidir tu próximo paso.</span></a>
+    <a href="https://github.com/inematds/cinco-futuros"><b>Cinco futuros</b><span>Cinco desenlaces posibles para la IA. Guía en desarrollo.</span></a>
+  </div>
+</div></section>
+
+<!-- ========== FECHO ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>¿Qué edad tendrás en 2036 y qué te gustaría haber logrado para entonces?</h2>
+  <p>Estrada 2036 está disponible gratis en línea en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <div class="cta"><a class="btn" href="#estrada">Ver mi camino</a></div>
+  <p class="tresv"><a href="https://github.com/inematds/estrada-2036/blob/main/PROMPT.es.md" target="_blank" rel="noopener">Cómo pedir un plan de 12 meses</a><a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Estrada 2036 · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+
+<script>
+/* Textos da interface (traduzidos nas versões en/ e es/) */
+var T={temaClaro:'Tema claro',temaEscuro:'Tema oscuro',copiado:'Copiado',avisoCopiado:'Solicitud copiada.',selecione:'Selecciona el texto y cópialo',pausar:'Pausar',repetir:'Repetir',
+  trimestres:['hoy: US$ 100','3 meses después: US$ 53','6 meses después: US$ 28','9 meses después: US$ 15','1 año después: US$ 8'],
+  lua:['Fecha prevista: septiembre de 2026','Ahora: principios de 2028'],zero:'US$ 0',mil:'US$ {n} mil'};
+window.ESTRADA_T={lang:'es-419',
+  tipos:{'MEDIDO':'Medido','PREVISÃO':'Pronóstico','META':'Meta','PLANO':'Plan'},
+  semIdade:'¿Cuántos años tendrás en {a}?',voce:'En {a} cumples {i}.',outro:'{nome}: {i}.',outroNome:'Quien te acompaña',
+  ano1:'1 año',anosN:'{n} años',menos1:'menos de 1 año',
+  disse:'{quem}, {data}',faixa:'Plazo: {f}',agora:'Haz esto ahora:',mais:'Cómo saber si ocurrió',cuidado:'Cuidado:',sinal:'La señal:',mudou:'Ya cambió:',mudouT:'antes: {antes}. Ahora: {agora}.',fonte:'Abrir la fuente',
+  vazio:'Nadie de esta lista puso una fecha para {a}. Aprovecha ese año para revisar lo que ya pasó.',aberta:'Aún dentro del plazo:',
+  alt:'La misma calle en {a}',andar:'Avanzar solo',parar:'Detener',invalido:'Escribe el año con cuatro dígitos, como 1988.',
+  copiada:'Camino copiado. Pégalo donde quieras.',copiaErro:'No se pudo copiar en este navegador.',copiaTit:'Mi camino hasta 2036',copiaFim:'Un pronóstico no es un hecho. Fechas y fuentes: https://inematds.github.io/estrada-2036/guia/es/'};
+</script>
+<script>
+(function(){
+  var K='estrada-2036-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+</script>
+<script>
+/* Os 4 tipos de data: um único loop, parado fora da tela; movimento reduzido = quadro final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, NS='http://www.w3.org/2000/svg';
+  function suave(x){ x=Math.max(0,Math.min(1,x)); return x*x*(3-2*x); }
+  function cria(g,tag,at){ var n=document.createElementNS(NS,tag); for(var k in at) n.setAttribute(k,at[k]); g.appendChild(n); return n; }
+  var FAZ={
+    medido:function(el){
+      var g=el.querySelector('[data-barras]'), leg=el.querySelector('[data-leg]'), v=[100,53,28,15,8];
+      var bs=v.map(function(_,i){ return cria(g,'rect',{x:22+i*66,width:50,rx:7,fill:i===4?'var(--fill)':'var(--c)'}); });
+      return {total:8200,d:function(t){ var k=Math.min(4,Math.floor(t/1150)), f=suave((t%1150)/600);
+        bs.forEach(function(b,i){ var alt=i<k?v[i]:(i===k?(t>=4*1150+600?v[i]:(i?v[i-1]:v[0])+(v[i]-(i?v[i-1]:v[0]))*f):0); if(i<4&&i<k) alt=v[i]; var h=alt*1.85; b.setAttribute('height',Math.max(0,h)); b.setAttribute('y',226-h); b.setAttribute('opacity',i<=k?1:0); });
+        leg.textContent=T.trimestres[k]; }};
+    },
+    previsao:function(el){
+      var g=el.querySelector('[data-pontos]'), ps=[];
+      for(var i=0;i<100;i++) ps.push(cria(g,'circle',{cx:27+(i%20)*16.1,cy:28+Math.floor(i/20)*38,r:6.4}));
+      return {total:9000,d:function(t){ var n=t<2600?35*suave(t/2600):50-15*Math.cos((t-2600)/6400*Math.PI*4);
+        ps.forEach(function(p,i){ var on=i<n; p.setAttribute('fill',on?'var(--c)':'transparent'); p.setAttribute('stroke',i<35||on?'var(--c)':(i<65?'var(--c)':'var(--dash)')); p.setAttribute('stroke-width',2); p.setAttribute('stroke-dasharray',i>=35&&i<65&&!on?'3 3':'none'); }); }};
+    },
+    meta:function(el){
+      var b=el.querySelector('[data-bandeira]'), l=el.querySelector('[data-leg]'), v=el.querySelector('[data-velha]');
+      return {total:7200,d:function(t){ var f=suave((t-2200)/1800), x=144+(304-144)*f, y=-46*Math.sin(Math.PI*f);
+        b.setAttribute('transform','translate('+x+' '+y+') rotate('+(14*Math.sin(Math.PI*f))+' 0 176)'); v.setAttribute('opacity',f>0.05?1:0);
+        l.textContent=T.lua[f>.5?1:0]; }};
+    },
+    plano:function(el){
+      var b=el.querySelector('[data-bola]'), l=el.querySelector('[data-leg]'), r=el.querySelector('[data-trilha]');
+      return {total:8000,d:function(t){ var f=suave((t-2400)/500), n=Math.round(44*suave((t-2900)/1500)); if(t>6600){ f=1-suave((t-6600)/500); n=Math.round(44*(1-suave((t-6600)/500))); }
+        b.setAttribute('cx',147+66*f); b.setAttribute('fill',f>.5?'var(--c)':'var(--mut)'); r.setAttribute('stroke',f>.5?'var(--c)':'var(--dash)');
+        l.textContent=n?T.mil.replace('{n}',n):T.zero; },fim:5600};
+    }
+  };
+  var cenas=[].slice.call(document.querySelectorAll('[data-anima]')).map(function(el){
+    var f=FAZ[el.getAttribute('data-anima')](el), btn=el.querySelector('[data-btn]');
+    var s={el:el,f:f,btn:btn,t:0,vis:false,play:!reduz}, fim=f.fim||f.total-1;
+    btn.onclick=function(){ if(reduz){ s.t=0; s.play=true; } else s.play=!s.play; btn.textContent=s.play?T.pausar:T.repetir; kick(); };
+    s.fim=fim; f.d(reduz?fim:0); if(reduz) btn.textContent=T.repetir; return s;
+  });
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){ if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){ var dt=Math.min(64,now-ult); ult=now; var algum=false;
+    cenas.forEach(function(s){ if(!s.vis||!s.play) return; algum=true; s.t+=dt;
+      if(reduz&&s.t>=s.fim){ s.t=s.fim; s.play=false; s.btn.textContent=T.repetir; } else if(s.t>=s.f.total) s.t=0;
+      s.f.d(s.t); });
+    if(algum) requestAnimationFrame(loop); else rodando=false; }
+  kick();
+})();
+/* O campo do topo leva o ano para a estrada */
+document.getElementById('h-form').addEventListener('submit',function(e){
+  e.preventDefault(); var d=document.getElementById('e-nasci'); d.value=document.getElementById('h-nasci').value; d.dispatchEvent(new Event('input'));
+  document.getElementById('estrada').scrollIntoView(); document.getElementById('e-form').requestSubmit();
+});
+</script>
+<script src="../assets/estrada-dados-es.js" defer></script>
+<script src="../assets/estrada.js" defer></script>
+</body>
+</html>
