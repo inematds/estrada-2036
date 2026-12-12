@@ -287,7 +287,7 @@
   .palco svg{width:100%;height:100%;display:block}
   .palco text{font-family:Sora,sans-serif;fill:var(--txt)}
   .palco .fraco{fill:var(--mut)}
-  .q-img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:22px;display:block}
+  .q-img{width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:22px;display:block}
   .mudas{list-style:none;margin:8px 0 0;padding:0}
   .mudas li{padding:12px 0;border-top:1px solid var(--line)} .mudas li:first-child{border-top:0}
   .mudas b{display:block} .mudas span{color:var(--mut);font-size:.97rem}
@@ -371,7 +371,7 @@
     <label class="campo">Ano em que você nasceu<input id="e-nasci" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1988" aria-describedby="e-erro"></label>
     <label class="campo opc">Alguém da família (opcional)<input id="e-nome2" type="text" maxlength="24" autocomplete="off" placeholder="Nome"></label>
     <label class="campo opc">Ano em que nasceu<input id="e-nasci2" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="2015"></label>
-    <button class="btn" type="submit">Andar pela estrada</button>
+    <button class="btn" type="submit">Ver a minha estrada</button>
   </form>
   <p class="e-erro" id="e-erro" role="alert"></p>
   <div class="e-tela">
@@ -527,27 +527,27 @@
     </article>
   </div>
 
-  <div class="tabela-wrap">
+  <div class="tabela-wrap" id="tabela">
   <table class="tabela">
-    <thead><tr><th>Ano</th><th>O que marcaram</th><th>Tipo</th><th>Quem</th></tr></thead>
+    <thead><tr><th>Ano</th><th>Tipo</th><th>O que marcaram</th><th>Quem (abre a fonte)</th></tr></thead>
     <tbody>
-      <tr><th>2026</th><td>A IA fica cerca de 13 vezes mais barata por ano</td><td>Medido</td><td>Epoch AI</td></tr>
-      <tr><th>2027–2028</th><td>A IA passa as pessoas em muitas tarefas de computador</td><td>Previsão</td><td>Mustafa Suleyman (Microsoft AI)</td></tr>
-      <tr><th>2027</th><td>A IA passa a pesquisar IA melhor que as pessoas</td><td>Previsão</td><td>AI Futures Project</td></tr>
-      <tr><th>2027</th><td>De 35% a 65% de chance de a IA fazer todo trabalho de escritório</td><td>Previsão</td><td>AI Futures Project</td></tr>
-      <tr><th>2027</th><td>Uma usina nuclear volta a funcionar, com a energia vendida à Microsoft</td><td>Meta</td><td>Constellation</td></tr>
-      <tr><th>2027</th><td>Robô para a casa começa a ser vendido fora dos Estados Unidos</td><td>Meta</td><td>1X</td></tr>
-      <tr><th>2028</th><td>Astronautas voltam a pisar na Lua</td><td>Meta</td><td>NASA</td></tr>
-      <tr><th>2029</th><td>A IA iguala uma pessoa em qualquer tarefa da mente</td><td>Previsão</td><td>Ray Kurzweil</td></tr>
-      <tr><th>2029–2031</th><td>A IA geral chega por volta de 2030</td><td>Previsão</td><td>Demis Hassabis (Google DeepMind)</td></tr>
-      <tr><th>2030</th><td>890 mil robôs com forma de gente entregues em um ano</td><td>Previsão</td><td>Goldman Sachs</td></tr>
-      <tr><th>2031–2032</th><td>Um foguete pousa em Marte, sem ninguém dentro</td><td>Previsão</td><td>Elon Musk (SpaceX)</td></tr>
-      <tr><th>2031–2036</th><td>Renda "épica" para todo mundo</td><td>Previsão</td><td>Elon Musk</td></tr>
-      <tr><th>2032</th><td>Um dividendo de US$ 44 mil por ano, se o plano for adotado</td><td>Plano</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
-      <tr><th>2035</th><td>US$ 1 milhão por pessoa, no mesmo plano</td><td>Plano</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
-      <tr><th>2035</th><td>6,5 milhões de robôs com forma de gente em um ano</td><td>Previsão</td><td>Goldman Sachs</td></tr>
-      <tr><th>2036</th><td>"O dinheiro não vai importar em 2036"</td><td>Previsão</td><td>Elon Musk</td></tr>
-      <tr><th>2045</th><td>A singularidade</td><td>Previsão</td><td>Ray Kurzweil</td></tr>
+      <tr><th>2026</th><td>Medido</td><td>A IA fica cerca de 13 vezes mais barata por ano</td><td><a href='https://epoch.ai/publications/the-plunging-price-of-thought' target='_blank' rel='noopener'>Epoch AI</a></td></tr>
+      <tr><th>2027–2028</th><td>Previsão</td><td>A IA passa as pessoas em muitas tarefas de computador</td><td><a href='https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/' target='_blank' rel='noopener'>Mustafa Suleyman (Microsoft AI)</a></td></tr>
+      <tr><th>2027</th><td>Previsão</td><td>A IA passa a pesquisar IA melhor que as pessoas</td><td><a href='https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in' target='_blank' rel='noopener'>AI Futures Project</a></td></tr>
+      <tr><th>2027</th><td>Previsão</td><td>De 35% a 65% de chance de a IA fazer todo trabalho de escritório</td><td><a href='https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in' target='_blank' rel='noopener'>AI Futures Project</a></td></tr>
+      <tr><th>2027</th><td>Meta</td><td>Uma usina nuclear volta a funcionar, com a energia vendida à Microsoft</td><td><a href='https://www.ans.org/news/2026-08-13/article-8291/secondquarter-updates-from-constellation-new-ppas-crane-restart-and-more/' target='_blank' rel='noopener'>Constellation</a></td></tr>
+      <tr><th>2027</th><td>Meta</td><td>Robô para a casa começa a ser vendido fora dos Estados Unidos</td><td><a href='https://www.1x.tech/discover/neo-home-robot' target='_blank' rel='noopener'>1X</a></td></tr>
+      <tr><th>2028</th><td>Meta</td><td>Astronautas voltam a pisar na Lua</td><td><a href='https://www.nasa.gov/event/artemis-iv/' target='_blank' rel='noopener'>NASA</a></td></tr>
+      <tr><th>2029</th><td>Previsão</td><td>A IA iguala uma pessoa em qualquer tarefa da mente</td><td><a href='https://garymarcus.substack.com/p/clarification-from-ray-kurzweil' target='_blank' rel='noopener'>Ray Kurzweil</a></td></tr>
+      <tr><th>2029–2031</th><td>Previsão</td><td>A IA geral chega por volta de 2030</td><td><a href='https://decrypt.co/370080/google-deepmind-agi-coming' target='_blank' rel='noopener'>Demis Hassabis (Google DeepMind)</a></td></tr>
+      <tr><th>2030</th><td>Previsão</td><td>890 mil robôs com forma de gente entregues em um ano</td><td><a href='https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/' target='_blank' rel='noopener'>Goldman Sachs</a></td></tr>
+      <tr><th>2031–2032</th><td>Previsão</td><td>Um foguete pousa em Marte, sem ninguém dentro</td><td><a href='https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/' target='_blank' rel='noopener'>Elon Musk (SpaceX)</a></td></tr>
+      <tr><th>2031–2036</th><td>Previsão</td><td>Renda "épica" para todo mundo</td><td><a href='https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/' target='_blank' rel='noopener'>Elon Musk</a></td></tr>
+      <tr><th>2032</th><td>Plano</td><td>Um dividendo de US$ 44 mil por ano, se o plano for adotado</td><td><a href='https://ai-2040.com/footnotes' target='_blank' rel='noopener'>AI Futures Project ("AI 2040: Plan A")</a></td></tr>
+      <tr><th>2035</th><td>Plano</td><td>US$ 1 milhão por pessoa, no mesmo plano</td><td><a href='https://ai-2040.com/footnotes' target='_blank' rel='noopener'>AI Futures Project ("AI 2040: Plan A")</a></td></tr>
+      <tr><th>2035</th><td>Previsão</td><td>6,5 milhões de robôs com forma de gente em um ano</td><td><a href='https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/' target='_blank' rel='noopener'>Goldman Sachs</a></td></tr>
+      <tr><th>2036</th><td>Previsão</td><td>"O dinheiro não vai importar em 2036"</td><td><a href='https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/' target='_blank' rel='noopener'>Elon Musk</a></td></tr>
+      <tr><th>2045</th><td>Previsão</td><td>A singularidade</td><td><a href='https://en.wikipedia.org/wiki/Predictions_made_by_Ray_Kurzweil' target='_blank' rel='noopener'>Ray Kurzweil</a></td></tr>
     </tbody>
   </table>
   </div>
@@ -621,7 +621,7 @@
       <ul class="lista">
         <li><div><strong>Que alguma data vai se cumprir.</strong><span>Previsão não é fato. Ela mostra quem disse, não garante.</span></div></li>
         <li><div><strong>Dizer se o seu emprego acaba.</strong><span>Tarefa não é emprego. Ninguém sabe a data do seu.</span></div></li>
-        <li><div><strong>Ter todas as previsões.</strong><span>São 17 datas, com fonte aberta e lida até 12/12/2026. Em 2033 e 2034 ninguém desta lista marcou nada, e a página diz isso.</span></div></li>
+        <li><div><strong>Ter todas as previsões.</strong><span>São 17 datas, com fonte aberta e lida até 12/12/2026. Ninguém desta lista marcou uma data só para 2033 ou 2034, e a página diz isso.</span></div></li>
       </ul>
     </div>
   </div>
@@ -630,10 +630,15 @@
 <!-- ========== NA PRÁTICA ========== -->
 <section id="comecar"><div class="wrap">
   <p class="kicker">Na prática</p>
-  <h2>Para ter a sua folha e o seu plano, cole este pedido na sua IA</h2>
+  <h2>Comece pelo plano, com a IA que você já usa</h2>
   <div class="col">
+  <p class="sub">É o jeito mais fácil e funciona no celular. Copie o pedido, cole na conversa e responda às perguntas, uma por vez. No fim você recebe o plano de 12 meses.</p>
+  <div class="cta" style="margin-top:18px"><button class="btn" id="copiarPlano" type="button">Copiar o pedido do plano</button></div>
+  <p class="mut" id="avisoPlano" role="status" style="min-height:1.6em;margin-top:8px"></p>
+  <h3 style="font-size:1.5rem;margin-top:34px">Quer também a folha da família para imprimir?</h3>
+  <p class="sub">Aí é no computador, com uma IA que mexe em arquivos. O Claude Code e o Codex são programas assim: você conversa, e eles criam os arquivos na sua pasta, pedindo licença antes.</p>
   <ol class="tres">
-    <li><p>Abra o <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> ou o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> numa pasta sua.</p></li>
+    <li><p>Instale o <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> ou o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> e abra numa pasta vazia. O site de cada um mostra como.</p></li>
     <li><p>Cole o pedido. A IA lê o projeto e conta o que vai fazer.</p></li>
     <li><p>Diga sim e responda às perguntas. Ela entrega a folha para imprimir e o plano de 12 meses.</p></li>
   </ol>
@@ -649,17 +654,57 @@
   </div>
   <figure class="print"><img src="assets/print-folha.jpg" alt="Folha pessoal de exemplo: a idade de Marina, de Davi e de Célia em cada ano, com a cena da rua e as ações" loading="lazy" width="1400" height="788"><figcaption>A folha pessoal, com uma família inventada: Marina, 38 anos, o filho Davi e a mãe Célia. <a href="../exemplo/estrada.html">Abrir o exemplo inteiro</a></figcaption></figure>
   <div class="cartoes3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
-    <div class="bloco"><h3>Quer só usar, sem instalar?</h3><p class="mut"><a href="#estrada">A estrada desta página</a> já mostra a sua idade em cada data. Para o plano, copie o <a href="https://github.com/inematds/estrada-2036/blob/main/PROMPT.md" target="_blank" rel="noopener">pedido da conversa</a> e cole na IA que você já usa.</p></div>
+    <div class="bloco"><h3>Quer só usar, sem instalar?</h3><p class="mut"><a href="#estrada">A estrada desta página</a> já mostra a sua idade em cada data. Para o plano, use o botão "Copiar o pedido do plano", no começo desta parte.</p></div>
     <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. Está tudo em <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">https://github.com/inematds/estrada-2036</a>, grátis e aberto.</p></div>
     <div class="bloco"><h3>É técnico?</h3><p class="mut">O passo a passo está no <a href="https://github.com/inematds/estrada-2036#instala%C3%A7%C3%A3o-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Para montar o seu, com outras datas: <a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a>.</p></div>
   </div>
 </div></section>
+
+<script type="text/plain" id="planoTxt">Você vai montar comigo um plano de 12 meses, com base nas datas que marcaram para a IA até 2036.
+
+FONTE DAS DATAS
+Leia https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (ou o arquivo que eu enviei).
+Se não conseguir ler, pare e me diga. Não siga de memória.
+Use só as datas desse arquivo. Em cada uma, diga o tipo (medido, previsão, meta ou plano), quem disse e quando.
+Previsão não é fato. Plano só acontece se for adotado. Não invente número, data, fonte, vaga nem salário.
+Se eu perguntar algo que o arquivo não responde, diga "não sei".
+
+PARTE 1: PERGUNTAS
+Faça uma pergunta por vez e espere a minha resposta. Posso pular qualquer uma.
+1. Em que ano você nasceu?
+2. O que você faz numa semana normal de trabalho? Conte de 5 a 10 tarefas.
+3. Dessas tarefas, quais são só no computador? Quais dependem de você estar lá?
+4. Quem mora com você ou depende de você, e em que ano nasceu cada um?
+5. Se a sua renda parasse hoje, por quantos meses você se manteria? (menos de 1, de 1 a 3, de 3 a 6, mais de 6, prefiro não dizer)
+6. Quantas horas por semana você consegue separar para isso, de verdade?
+7. O que você não quer perder, aconteça o que acontecer?
+
+PARTE 2: A MINHA ESTRADA
+Mostre uma tabela de 2027 a 2036: o ano, a minha idade, a idade de quem mora comigo e, no máximo, duas datas do arquivo
+que mexem com a vida que eu contei. Se ninguém marcou data para um ano, escreva "sem data nesta lista".
+
+PARTE 3: O PLANO DE 12 MESES
+Uma ação por mês, a partir do mês que vem. Para cada mês, quatro linhas:
+- A ação, que caiba nas horas que eu disse.
+- Como eu sei que terminei (algo que dá para mostrar a alguém).
+- De qual data da estrada ela vem, com o tipo e quem disse.
+- Por que ela vale a pena mesmo se essa data errar.
+Regras: comece pelo mais fácil. Nenhuma ação depende de comprar curso ou ferramenta paga. Nada de conselho de
+investimento. Se a minha reserva for menor que 3 meses, os 3 primeiros meses cuidam disso antes de qualquer novidade.
+
+PARTE 4: FECHO
+1. Diga qual é a única coisa para eu fazer nesta semana.
+2. Diga as duas próximas datas a conferir e qual é o sinal de que aconteceu (está no campo "sinal" do arquivo).
+3. Pergunte o que eu mudaria no plano. Ajuste e entregue a versão final pronta para imprimir.
+
+Escreva em português simples, sem termo técnico e sem exagero. Comece pela pergunta 1.</script>
 
 <!-- ========== VÍDEO ========== -->
 <section id="video"><div class="wrap">
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <p class="kicker">Vídeo</p>
   <h2>O vídeo desta estrada entra aqui</h2>
+  <figure class="print" style="max-width:860px"><img src="assets/anos/2036.jpg" alt="A mesma rua em 2036: casa pintada, árvore florida e uma cadeira de escritório coberta de plantas" loading="lazy" width="1400" height="788"><figcaption>Em breve.</figcaption></figure>
   <p class="sub">Está em produção. Enquanto isso, toque em "Andar sozinho" <a href="#estrada">na sua estrada</a> e veja os dez anos passarem na mesma rua.</p>
 </div></section>
 
@@ -670,10 +715,10 @@
   <div class="numeros">
     <div class="numero"><b>17</b><span>datas na lista: 1 medida, 11 previsões, 3 metas e 2 planos. Todas com a fonte aberta e lida.</span></div>
     <div class="numero"><b>7 de 17</b><span>já tinham mudado de data, de número ou de promessa. A página mostra a antiga e a nova.</span></div>
-    <div class="numero"><b>1</b><span>prazo já venceu, e atrasou: o pouso na Lua de setembro de 2026.</span></div>
+    <div class="numero"><b>0 de 1</b><span>é o placar de quem acertou até aqui. Só um prazo venceu, o pouso na Lua de setembro de 2026, e atrasou.</span></div>
     <div class="numero"><b>14 de 14</b><span>testes automáticos passando em 12/12/2026, entre eles o que compara esta página com a lista de datas.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Fontes principais: <a href="https://epoch.ai/publications/the-plunging-price-of-thought" target="_blank" rel="noopener">Epoch AI</a>, <a href="https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/" target="_blank" rel="noopener">Fortune (Suleyman)</a>, <a href="https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in" target="_blank" rel="noopener">AI Futures Project</a>, <a href="https://www.nasa.gov/event/artemis-iv/" target="_blank" rel="noopener">NASA</a>, <a href="https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/" target="_blank" rel="noopener">Fortune (Musk)</a> e <a href="https://ai-2040.com/footnotes" target="_blank" rel="noopener">AI 2040: Plan A</a>, em inglês. A fonte de cada data está no cartão dela, em "Como saber se aconteceu".</p>
+  <p class="sub" style="font-size:.93rem">Fontes principais: <a href="https://epoch.ai/publications/the-plunging-price-of-thought" target="_blank" rel="noopener">Epoch AI</a>, <a href="https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/" target="_blank" rel="noopener">Fortune (Suleyman)</a>, <a href="https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in" target="_blank" rel="noopener">AI Futures Project</a>, <a href="https://www.nasa.gov/event/artemis-iv/" target="_blank" rel="noopener">NASA</a>, <a href="https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/" target="_blank" rel="noopener">Fortune (Musk)</a> e <a href="https://ai-2040.com/footnotes" target="_blank" rel="noopener">AI 2040: Plan A</a>, em inglês. A fonte de cada uma das 17 datas está <a href="#tabela">na tabela</a>, no nome de quem falou.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -728,9 +773,9 @@ window.ESTRADA_T={lang:'pt-BR',
   tipos:{'MEDIDO':'Medido','PREVISÃO':'Previsão','META':'Meta','PLANO':'Plano'},
   semIdade:'Em {a}, que idade você vai ter?',voce:'Em {a}, você completa {i}.',outro:'{nome}: {i}.',outroNome:'Quem está com você',
   ano1:'1 ano',anosN:'{n} anos',menos1:'menos de 1 ano',
-  disse:'{quem}, {data}',faixa:'Prazo: {f}',agora:'Faça agora:',mais:'Como saber se aconteceu',cuidado:'Cuidado:',sinal:'O sinal:',mudou:'Já mudou:',mudouT:'antes: {antes}. Agora: {agora}.',fonte:'Abrir a fonte',
+  disse:'{quem}, {data}',faixa:'Prazo: {f}',agora:'Faça agora:',mais:'Fonte, cuidado e o sinal',cuidado:'Cuidado:',sinal:'O sinal:',mudou:'Já mudou:',mudouT:'antes: {antes}. Agora: {agora}.',fonte:'Abrir a fonte',
   vazio:'Ninguém desta lista marcou uma data para {a}. Ano bom para conferir o que já passou.',aberta:'Ainda no prazo:',
-  alt:'A mesma rua em {a}',andar:'Andar sozinho',parar:'Parar',invalido:'Digite o ano com quatro números, como 1988.',
+  alt:'A mesma rua em {a}',andar:'Andar sozinho',parar:'Parar',planoOk:'Copiado. Agora cole na conversa com a sua IA.',invalido:'Digite um ano entre 1916 e 2026, com quatro números.',
   copiada:'Estrada copiada. Cole onde quiser.',copiaErro:'Não deu para copiar neste navegador.',copiaTit:'Minha estrada até 2036',copiaFim:'Previsão não é fato. Datas e fontes: https://inematds.github.io/estrada-2036/guia/'};
 </script>
 <script>

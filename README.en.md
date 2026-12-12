@@ -32,16 +32,16 @@ Read the README, PROMPT.en.md, and estrada.json in https://github.com/inematds/e
 
 ## What it doesn’t do
 
-- It doesn’t make predictions. It organizes other people’s forecasts and links to the sources.
-- It doesn’t tell you whether your job will go away. A job is made up of many tasks.
-- It doesn’t cover every forecast. It lists 17 dates from public sources reviewed through December 12, 2026. No one on the list gave a date in 2033 or 2034.
+- It makes no forecasts of its own. It organizes other people’s forecasts and links to their sources.
+- It can’t tell you whether your job will go away. A job includes many tasks.
+- It covers 17 dates from publicly available sources reviewed through December 12, 2026. None of the sources singled out 2033 or 2034.
 - It doesn’t send anything over the internet.
 
 ---
 
 ## Technical setup
 
-Python 3.8 or later. Uses only the Python standard library. Tested on Linux with Python 3.12 on December 12, 2026.
+Python 3.8 or later. Uses only the standard library. Tested on Linux with Python 3.12 on December 12, 2026.
 
 ```bash
 git clone https://github.com/inematds/estrada-2036.git
@@ -59,7 +59,7 @@ python3 estrada.py minha --nasci 1988 --nome Marina --trabalho contadora \
 This creates `minha/estrada.html` for viewing and printing, with images included, and `minha/estrada.md` for editing.
 The `minha/` folder is listed in `.gitignore`, so your data stays out of the repository.
 
-### Check what was due
+### Check which dates have passed
 
 ```bash
 python3 estrada.py conferir                                               # o que venceu e espera marca
@@ -67,18 +67,18 @@ python3 estrada.py conferir --marcar ID=aconteceu --prova https://...     # ou a
 python3 estrada.py placar                                                 # acerto por pessoa que previu
 ```
 
-Only forecasts and targets count on the scoreboard. Plans are recommendations and stay off the scoreboard. You need a link to evidence to record an outcome.
+Only forecasts and targets count toward the scoreboard. Plans are recommendations. You need a link to evidence to record an outcome.
 
-### The files
+### Files
 
 | File | What it does |
 |---|---|
-| `estrada.json` | Tracks each date, its type, who announced it and when, the source, the sign, the status, and whether the deadline has changed |
+| `estrada.json` | Lists each date, its type, who gave it, when they gave it, the source, the sign, the status, and whether the deadline has changed |
 | `estrada.py` | Creates the sheet, checks deadlines, and shows the scoreboard |
-| `PROMPT.en.md` | The prompt that asks AI to build the 12-month plan |
-| `gerar_dados_guia.py` + `traducoes/` | levam o `estrada.json` para o guia em PT, EN e ES |
+| `PROMPT.en.md` | The prompt that asks AI to create the 12-month plan |
+| `gerar_dados_guia.py` + `traducoes/` | Bring `estrada.json` into the guide in PT, EN e ES |
 | `testes/` | Automated tests |
-| `guia/` | The how-to page |
+| `guia/` | The user guide. The root `index.html` takes you there |
 
 ## The process from start to finish
 

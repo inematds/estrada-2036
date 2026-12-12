@@ -33,7 +33,7 @@ Leia o projeto https://github.com/inematds/estrada-2036 (o README, o PROMPT.md e
 
 - Não prevê nada: só organiza o que outras pessoas previram, com a fonte.
 - Não diz se o seu emprego acaba. Tarefa não é emprego.
-- Não tem todas as previsões: são 17 datas, com fonte aberta e lida até 12/12/2026. Em 2033 e 2034 ninguém desta lista marcou nada.
+- Não tem todas as previsões: são 17 datas, com fonte aberta e lida até 12/12/2026. Ninguém desta lista marcou uma data só para 2033 ou 2034.
 - Não envia nada pela internet.
 
 ---
@@ -77,7 +77,7 @@ Só previsão e meta contam no placar. Plano é recomendação e fica de fora. S
 | `PROMPT.md` | o pedido para a IA montar o plano de 12 meses |
 | `gerar_dados_guia.py` + `traducoes/` | levam o `estrada.json` para o guia em PT, EN e ES |
 | `testes/` | testes automáticos |
-| `guia/` | a página de uso |
+| `guia/` | a página de uso (o `index.html` da raiz só leva até ela) |
 
 ## O processo, do início ao fim
 

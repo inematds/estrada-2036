@@ -286,7 +286,7 @@
   .palco svg{width:100%;height:100%;display:block}
   .palco text{font-family:Sora,sans-serif;fill:var(--txt)}
   .palco .fraco{fill:var(--mut)}
-  .q-img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:22px;display:block}
+  .q-img{width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:22px;display:block}
   .mudas{list-style:none;margin:8px 0 0;padding:0}
   .mudas li{padding:12px 0;border-top:1px solid var(--line)} .mudas li:first-child{border-top:0}
   .mudas b{display:block} .mudas span{color:var(--mut);font-size:.97rem}
@@ -366,12 +366,12 @@
 <!-- ========== ESTRADA INTERATIVA ========== -->
 <section id="estrada" data-assets="../assets/" aria-labelledby="e-tit"><div class="wrap">
   <h2 id="e-tit">Your road from 2027 to 2036</h2>
-  <p class="sub">Enter the year you were born. You can also add a child or a parent. Then tap each year.</p>
+  <p class="sub">Enter your birth year. You can also add a family member, like a child or parent. Then tap each year.</p>
   <form class="e-form" id="e-form" novalidate>
     <label class="campo">Your birth year<input id="e-nasci" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="1988" aria-describedby="e-erro"></label>
     <label class="campo opc">Family member (optional)<input id="e-nome2" type="text" maxlength="24" autocomplete="off" placeholder="Name"></label>
     <label class="campo opc">Their birth year<input id="e-nasci2" type="text" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="2015"></label>
-    <button class="btn" type="submit">Walk the road</button>
+    <button class="btn" type="submit">See my road</button>
   </form>
   <p class="e-erro" id="e-erro" role="alert"></p>
   <div class="e-tela">
@@ -385,7 +385,7 @@
     <span class="e-aviso" id="e-aviso" role="status"></span>
   </div>
   <div class="e-paradas" id="e-paradas" aria-live="off"></div>
-  <noscript><p class="e-vazio">Turn on JavaScript in your browser to see your road. The dates are also in the table below.</p></noscript>
+  <noscript><p class="e-vazio">Enable JavaScript in your browser to see your road. The dates are also in the table below.</p></noscript>
 </div></section>
 
 <!-- ========== EM UMA FRASE ========== -->
@@ -451,14 +451,14 @@
 <!-- ========== OS 4 TIPOS DE DATA ========== -->
 <section id="tipos"><div class="wrap">
   <p class="kicker">The 4 types of dates</p>
-  <h2>Measured, Forecast, Target, or Plan? Each means something different</h2>
-  <p class="sub">Headlines lump them together. Knowing which type you’re looking at helps you decide how much weight to give each date.</p>
+  <h2>Measured, forecast, target, or plan? Each date means something different</h2>
+  <p class="sub">Headlines lump them together. Knowing which type you're looking at helps you decide how much weight to give it.</p>
   <div class="jeitos-l">
 
     <article class="jeito-l tp t-medido">
       <div class="scan" data-anima="medido">
-        <div class="ctl"><span>The same task over one year</span><button type="button" data-btn>Pause</button></div>
-        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="A task that cost $100 costs $8 a year later">
+        <div class="ctl"><span>The cost of the same task over a year</span><button type="button" data-btn>Pause</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="The cost of a task drops from $100 to $8 after one year">
           <g data-barras></g>
           <text x="180" y="22" text-anchor="middle" font-size="15" font-weight="800" data-leg>Today: $100</text></svg></div>
       </div>
@@ -466,15 +466,15 @@
         <p class="num">Type 1</p>
         <h3>Measured</h3>
         <p class="bom">It already happened, and someone measured it.</p>
-        <p>Since 2023, the cost of getting the same result with AI has dropped by about 47% every three months. After a year, what cost $100 costs about $8. A research group called Epoch AI measured the drop.</p>
-        <p class="analogia"><b>What to do:</b> Use this as a starting point. If a task is too expensive or takes too long with AI today, try it again in three months.</p>
+        <p>Since 2023, the cost of getting the same result with AI has fallen about 47% every three months. After a year, a task that cost $100 costs about $8. Epoch AI, a research group, measured the drop.</p>
+        <p class="analogia"><b>What to do:</b> Use it as a starting point. If an AI task costs too much or takes too long today, try it again in three months.</p>
       </div>
     </article>
 
     <article class="jeito-l tp t-previsao">
       <div class="scan" data-anima="previsao">
         <div class="ctl"><span>Out of 100 possible futures</span><button type="button" data-btn>Pause</button></div>
-        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="35 to 65 out of 100 dots light up">
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="Of 100 dots, 35 to 65 light up">
           <g data-pontos></g>
           <text x="180" y="228" text-anchor="middle" font-size="15" font-weight="800" data-leg>It happens in 35 to 65 of them</text></svg></div>
       </div>
@@ -482,15 +482,15 @@
         <p class="num">Type 2</p>
         <h3>Forecast</h3>
         <p class="bom">Someone thinks it will happen.</p>
-        <p>The AI Futures Project puts the odds at 35% to 65% that AI will be able to do all office work before 2028. The odds of it not happening are nearly the same.</p>
-        <p class="analogia"><b>What to do:</b> Treat it like a weather forecast. With a 50% chance of rain, you can keep your plans and pack an umbrella.</p>
+        <p>The AI Futures Project estimates a 35% to 65% chance that AI will be able to do all office work before 2028. The odds are close to even.</p>
+        <p class="analogia"><b>What to do:</b> Treat it like a weather forecast. If there's a 50% chance of rain, go on your trip and pack an umbrella.</p>
       </div>
     </article>
 
     <article class="jeito-l tp t-meta">
       <div class="scan" data-anima="meta">
         <div class="ctl"><span>Astronauts return to the Moon</span><button type="button" data-btn>Pause</button></div>
-        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="The Moon landing moves from September 2026 to early 2028">
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="The Moon landing date moves from September 2026 to early 2028">
           <line x1="30" y1="176" x2="330" y2="176" stroke="var(--dash)" stroke-width="6" stroke-linecap="round"/>
           <g font-size="14" text-anchor="middle" class="fraco"><text x="60" y="206" class="fraco">2026</text><text x="180" y="206" class="fraco">2027</text><text x="300" y="206" class="fraco">2028</text></g>
           <g data-velha><line x1="144" y1="176" x2="144" y2="112" stroke="var(--bad)" stroke-width="4" stroke-dasharray="6 5"/></g>
@@ -500,54 +500,54 @@
       <div class="jl-txt">
         <p class="num">Type 3</p>
         <h3>Target</h3>
-        <p class="bom">A company or agency set a date it aims to meet.</p>
-        <p>In January 2024, NASA set September 2026 as the target for landing astronauts on the Moon. September came and went. The target is now early 2028, on a different mission.</p>
-        <p class="analogia"><b>What to do:</b> Think of it like the date your new house is supposed to be ready. Keep an eye on the schedule and wait until the new house is ready before selling the old one.</p>
+        <p class="bom">A company or agency set a date for itself.</p>
+        <p>In January 2024, NASA aimed to land astronauts on the Moon in September 2026. September came and went. The current target is early 2028, on a different mission.</p>
+        <p class="analogia"><b>What to do:</b> Think of it as the date your new house is supposed to be ready. Keep an eye on progress and hold off on selling your old house.</p>
       </div>
     </article>
 
     <article class="jeito-l tp t-plano">
       <div class="scan" data-anima="plano">
-        <div class="ctl"><span>The plan’s annual payout</span><button type="button" data-btn>Pause</button></div>
-        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="The payout in 2032 is $0 without the plan and $44,000 if it’s adopted">
+        <div class="ctl"><span>The plan's annual payout</span><button type="button" data-btn>Pause</button></div>
+        <div class="palco"><svg viewBox="0 0 360 236" role="img" aria-label="The payout is $0 without approval and $44,000 in 2032 if the plan is approved">
           <text x="180" y="46" text-anchor="middle" font-size="16" font-weight="600" class="fraco">Was the plan adopted?</text>
           <rect x="120" y="66" width="120" height="54" rx="27" fill="none" stroke="var(--dash)" stroke-width="4" data-trilha/>
           <circle cx="147" cy="93" r="19" fill="var(--mut)" data-bola/>
           <text x="104" y="99" text-anchor="end" font-size="17" font-weight="800">No</text><text x="256" y="99" font-size="17" font-weight="800">Yes</text>
           <text x="180" y="186" text-anchor="middle" font-size="42" font-weight="800" data-leg>$0</text>
-          <text x="180" y="216" text-anchor="middle" font-size="14" class="fraco">per person in the U.S. in 2032</text></svg></div>
+          <text x="180" y="216" text-anchor="middle" font-size="14" class="fraco">per person in the United States in 2032</text></svg></div>
       </div>
       <div class="jl-txt">
         <p class="num">Type 4</p>
         <h3>Plan</h3>
         <p class="bom">Someone proposes it. It only happens if the plan is adopted.</p>
-        <p>"AI 2040: Plan A" proposes sharing the money generated by AI and robots with the public. Under the plan, people in the United States would get about $44,000 each in 2032. The authors describe this as a recommendation. The payment depends on the plan being adopted.</p>
-        <p class="analogia"><b>What to do:</b> Think of a blueprint for a house. People can move in once it’s built. Before counting on the money, ask whether anyone has approved the plan and who did.</p>
+        <p>"AI 2040: Plan A" proposes sharing the money generated by AI and robots with the public. Under the plan, people in the United States would receive about $44,000 each in 2032. The authors present it as a recommendation for what to do.</p>
+        <p class="analogia"><b>What to do:</b> Think of a blueprint for a house. The house only exists on paper. Before you count on the money, ask who approved the plan.</p>
       </div>
     </article>
   </div>
 
-  <div class="tabela-wrap">
+  <div class="tabela-wrap" id="tabela">
   <table class="tabela">
-    <thead><tr><th>Year</th><th>Milestone</th><th>Type</th><th>Who</th></tr></thead>
+    <thead><tr><th>Year</th><th>Type</th><th>What the date refers to</th><th>Who (opens the source)</th></tr></thead>
     <tbody>
-      <tr><th>2026</th><td>AI costs about 13 times less each year</td><td>Measured</td><td>Epoch AI</td></tr>
-      <tr><th>2027–2028</th><td>AI outperforms people at many computer tasks</td><td>Forecast</td><td>Mustafa Suleyman (Microsoft AI)</td></tr>
-      <tr><th>2027</th><td>AI gets better than people at researching AI</td><td>Forecast</td><td>AI Futures Project</td></tr>
-      <tr><th>2027</th><td>A 35% to 65% chance that AI can do all office work</td><td>Forecast</td><td>AI Futures Project</td></tr>
-      <tr><th>2027</th><td>A nuclear plant restarts and sells its power to Microsoft</td><td>Target</td><td>Constellation</td></tr>
-      <tr><th>2027</th><td>A home robot goes on sale outside the United States</td><td>Target</td><td>1X</td></tr>
-      <tr><th>2028</th><td>Astronauts walk on the Moon again</td><td>Target</td><td>NASA</td></tr>
-      <tr><th>2029</th><td>AI matches people at any mental task</td><td>Forecast</td><td>Ray Kurzweil</td></tr>
-      <tr><th>2029–2031</th><td>Artificial general intelligence arrives around 2030</td><td>Forecast</td><td>Demis Hassabis (Google DeepMind)</td></tr>
-      <tr><th>2030</th><td>890,000 human-shaped robots delivered in one year</td><td>Forecast</td><td>Goldman Sachs</td></tr>
-      <tr><th>2031–2032</th><td>A rocket lands on Mars with no one on board</td><td>Forecast</td><td>Elon Musk (SpaceX)</td></tr>
-      <tr><th>2031–2036</th><td>"Epic" income for everyone</td><td>Forecast</td><td>Elon Musk</td></tr>
-      <tr><th>2032</th><td>A $44,000 yearly dividend if the plan is adopted</td><td>Plan</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
-      <tr><th>2035</th><td>$1 million per person under the same plan</td><td>Plan</td><td>AI Futures Project ("AI 2040: Plan A")</td></tr>
-      <tr><th>2035</th><td>6.5 million human-shaped robots delivered in one year</td><td>Forecast</td><td>Goldman Sachs</td></tr>
-      <tr><th>2036</th><td>"Money won't matter in 2036"</td><td>Forecast</td><td>Elon Musk</td></tr>
-      <tr><th>2045</th><td>The singularity</td><td>Forecast</td><td>Ray Kurzweil</td></tr>
+      <tr><th>2026</th><td>Measured</td><td>AI costs about 13 times less each year</td><td><a href='https://epoch.ai/publications/the-plunging-price-of-thought' target='_blank' rel='noopener'>Epoch AI</a></td></tr>
+      <tr><th>2027–2028</th><td>Forecast</td><td>AI outperforms people at many computer tasks</td><td><a href='https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/' target='_blank' rel='noopener'>Mustafa Suleyman (Microsoft AI)</a></td></tr>
+      <tr><th>2027</th><td>Forecast</td><td>AI gets better than people at researching AI</td><td><a href='https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in' target='_blank' rel='noopener'>AI Futures Project</a></td></tr>
+      <tr><th>2027</th><td>Forecast</td><td>A 35% to 65% chance that AI can do all office work</td><td><a href='https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in' target='_blank' rel='noopener'>AI Futures Project</a></td></tr>
+      <tr><th>2027</th><td>Target</td><td>A nuclear plant restarts and sells its power to Microsoft</td><td><a href='https://www.ans.org/news/2026-08-13/article-8291/secondquarter-updates-from-constellation-new-ppas-crane-restart-and-more/' target='_blank' rel='noopener'>Constellation</a></td></tr>
+      <tr><th>2027</th><td>Target</td><td>A home robot goes on sale outside the United States</td><td><a href='https://www.1x.tech/discover/neo-home-robot' target='_blank' rel='noopener'>1X</a></td></tr>
+      <tr><th>2028</th><td>Target</td><td>Astronauts walk on the Moon again</td><td><a href='https://www.nasa.gov/event/artemis-iv/' target='_blank' rel='noopener'>NASA</a></td></tr>
+      <tr><th>2029</th><td>Forecast</td><td>AI matches people at any mental task</td><td><a href='https://garymarcus.substack.com/p/clarification-from-ray-kurzweil' target='_blank' rel='noopener'>Ray Kurzweil</a></td></tr>
+      <tr><th>2029–2031</th><td>Forecast</td><td>Artificial general intelligence arrives around 2030</td><td><a href='https://decrypt.co/370080/google-deepmind-agi-coming' target='_blank' rel='noopener'>Demis Hassabis (Google DeepMind)</a></td></tr>
+      <tr><th>2030</th><td>Forecast</td><td>890,000 human-shaped robots delivered in one year</td><td><a href='https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/' target='_blank' rel='noopener'>Goldman Sachs</a></td></tr>
+      <tr><th>2031–2032</th><td>Forecast</td><td>A rocket lands on Mars with no one on board</td><td><a href='https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/' target='_blank' rel='noopener'>Elon Musk (SpaceX)</a></td></tr>
+      <tr><th>2031–2036</th><td>Forecast</td><td>"Epic" income for everyone</td><td><a href='https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/' target='_blank' rel='noopener'>Elon Musk</a></td></tr>
+      <tr><th>2032</th><td>Plan</td><td>A $44,000 yearly dividend if the plan is adopted</td><td><a href='https://ai-2040.com/footnotes' target='_blank' rel='noopener'>AI Futures Project ("AI 2040: Plan A")</a></td></tr>
+      <tr><th>2035</th><td>Plan</td><td>$1 million per person under the same plan</td><td><a href='https://ai-2040.com/footnotes' target='_blank' rel='noopener'>AI Futures Project ("AI 2040: Plan A")</a></td></tr>
+      <tr><th>2035</th><td>Forecast</td><td>6.5 million human-shaped robots delivered in one year</td><td><a href='https://247wallst.com/investing/2026/09/13/robots-everywhere-goldman-sachs-now-sees-6-5-million-humanoid-robots-by-2035/' target='_blank' rel='noopener'>Goldman Sachs</a></td></tr>
+      <tr><th>2036</th><td>Forecast</td><td>"Money won't matter in 2036"</td><td><a href='https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/' target='_blank' rel='noopener'>Elon Musk</a></td></tr>
+      <tr><th>2045</th><td>Forecast</td><td>The singularity</td><td><a href='https://en.wikipedia.org/wiki/Predictions_made_by_Ray_Kurzweil' target='_blank' rel='noopener'>Ray Kurzweil</a></td></tr>
     </tbody>
   </table>
   </div>
@@ -606,22 +606,22 @@
 <!-- ========== PRECISA ========== -->
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before you start</p>
-  <h2>What you’ll need and what the road can’t promise</h2>
+  <h2>What you need and what the road can’t promise</h2>
   <div class="duas">
     <div class="bloco">
-      <h3>What you’ll need</h3>
+      <h3>What you need</h3>
       <ul class="lista sim">
-        <li><div><strong>To see the road, all you need is this page.</strong><span>Open it on your phone or computer. No sign-up required.</span></div></li>
-        <li><div><strong>For the 12-month plan, you’ll need an AI chatbot.</strong><span>Use the one you already use. Just paste in some text and answer the questions.</span></div></li>
-        <li><div><strong>For the printable sheet, you’ll need a computer.</strong><span>An AI tool like Claude Code or Codex can make it for you. It will always ask for your permission first. The sheet comes out in Portuguese; the same AI translates it for you. Tested on Linux on December 12, 2026.</span></div></li>
+        <li><div><strong>To see the road: just this page.</strong><span>Use your phone or computer. No sign-up needed.</span></div></li>
+        <li><div><strong>For the 12-month plan: an AI chatbot.</strong><span>Use whichever one you already use. Paste in some text and answer the questions.</span></div></li>
+        <li><div><strong>For the printable sheet: a computer.</strong><span>An AI tool like Claude Code or Codex can prepare it for you. It always asks permission first. The sheet comes out in Portuguese; the same AI translates it for you. Tested on Linux on December 12, 2026.</span></div></li>
       </ul>
     </div>
     <div class="bloco">
       <h3>What the road can’t promise</h3>
       <ul class="lista">
-        <li><div><strong>That any forecast will come true on schedule.</strong><span>Each forecast shows who made it. Dates can change, and some events may never happen.</span></div></li>
-        <li><div><strong>To tell you whether your job will go away.</strong><span>A job is made up of many tasks. No one knows if or when yours might go away.</span></div></li>
-        <li><div><strong>To include every forecast.</strong><span>The road covers 17 dates from public sources reviewed through December 12, 2026. No one on this list gave a date in 2033 or 2034, and the page shows those gaps.</span></div></li>
+        <li><div><strong>That any forecast will come true on schedule.</strong><span>The page shows who made each forecast. The timing is uncertain.</span></div></li>
+        <li><div><strong>Whether you’ll lose your job.</strong><span>A job includes many tasks. No one knows when yours might end.</span></div></li>
+        <li><div><strong>That it covers every forecast.</strong><span>It lists 17 dates from public sources reviewed through December 12, 2026. The page notes that none of the forecasts singles out 2033 or 2034.</span></div></li>
       </ul>
     </div>
   </div>
@@ -630,37 +630,82 @@
 <!-- ========== NA PRÁTICA ========== -->
 <section id="comecar"><div class="wrap">
   <p class="kicker">Getting started</p>
-  <h2>Paste this prompt into your AI to get your sheet and plan</h2>
+  <h2>Start with a plan using the AI you already use</h2>
   <div class="col">
+  <p class="sub">This is the easiest way to start, and it works on your phone. Copy the prompt, paste it into your AI chat, and answer one question at a time. At the end, you’ll get a 12-month plan.</p>
+  <div class="cta" style="margin-top:18px"><button class="btn" id="copiarPlano" type="button">Copy the plan prompt</button></div>
+  <p class="mut" id="avisoPlano" role="status" style="min-height:1.6em;margin-top:8px"></p>
+  <h3 style="font-size:1.5rem;margin-top:34px">Want a family sheet you can print, too?</h3>
+  <p class="sub">For that, use a computer and an AI tool that can work with files. Claude Code and Codex both do this. You tell them what you want, and they ask permission before creating files in your folder.</p>
   <ol class="tres">
-    <li><p>Open <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> in a folder of your choice.</p></li>
-    <li><p>Paste the prompt. The AI reads through the project and tells you what it plans to do.</p></li>
+    <li><p>Install <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> and open it in an empty folder. Each tool’s website shows you how.</p></li>
+    <li><p>Paste the prompt. The AI reads the project files and tells you what it plans to do.</p></li>
     <li><p>Say yes and answer the questions. You’ll get a printable sheet and a 12-month plan.</p></li>
   </ol>
   <div class="pedido">
     <div class="pedido-barra">
-      <p>Just copy this text. It’s written for the AI.</p>
+      <p>Just copy this prompt and give it to your AI.</p>
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the README, PROMPT.en.md, and estrada.json in https://github.com/inematds/estrada-2036. Explain in plain language what the project does and what it doesn’t promise. Wait for me to say yes before installing or changing anything. Once I say yes, follow these steps. 1) Download the project into a folder on my computer and run the tests. 2) Ask me one question at a time. Find out what year I was born, what I do for work, who lives with me, and what year each person was born. 3) Create my road and translate the sheet (it comes out in Portuguese) into English, and open it so I can see and print it. 4) Follow PROMPT.en.md and work with me to make a 12-month plan with one action each month. Use only the dates in estrada.json. Always label each date as measured, forecast, target, or plan. Don’t make up any numbers, dates, or sources. Keep my answers on my computer.</pre>
+<pre id="pedidoTxt">Read the project at https://github.com/inematds/estrada-2036 (the README, PROMPT.en.md, and estrada.json). Explain in plain English what the project does and what it doesn’t promise. Wait for my approval before installing or changing anything. Once I say yes: 1) download the project into a folder on my computer and run the tests; 2) ask me one question at a time about my birth year, what I do for work, who lives with me, and what year each person was born; 3) generate my road, translate the sheet into English (it comes out in Portuguese), and open it so I can view and print it; 4) follow PROMPT.en.md and work with me to make a 12-month plan with one action per month. Use only the dates in estrada.json and always label each one as measured, forecast, target, or plan. Don’t make up any numbers, dates, or sources. Keep my answers on my computer.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   </div>
-  <figure class="print"><img src="../assets/print-folha.jpg" alt="Sample personal sheet showing how old Marina, Davi, and Célia are each year, along with a street scene and actions to take" loading="lazy" width="1400" height="788"><figcaption>This sample sheet features a fictional family. Marina is 38, Davi is her son, and Célia is her mother. <a href="../../exemplo/estrada.html">Open the full example (in Portuguese)</a></figcaption></figure>
+  <figure class="print"><img src="../assets/print-folha.jpg" alt="Sample personal sheet showing how old Marina, Davi, and Célia are each year, along with the street scene and action steps" loading="lazy" width="1400" height="788"><figcaption>This sample personal sheet shows a fictional family with Marina, 38, her son Davi, and her mother Célia. <a href="../../exemplo/estrada.html">Open the full example (in Portuguese)</a></figcaption></figure>
   <div class="cartoes3" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
-    <div class="bloco"><h3>Want to use it without installing anything?</h3><p class="mut"><a href="#estrada">The road on this page</a> already shows how old you’ll be on each date. To make your plan, copy the <a href="https://github.com/inematds/estrada-2036/blob/main/PROMPT.en.md" target="_blank" rel="noopener">conversation prompt</a> and paste it into the AI you already use.</p></div>
-    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There’s no installer. The entire project is free and open source at <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">https://github.com/inematds/estrada-2036</a>.</p></div>
-    <div class="bloco"><h3>What if I want to set it up myself?</h3><p class="mut">The <a href="https://github.com/inematds/estrada-2036/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">README</a> has step-by-step instructions. To build your own version with different dates, see <a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a>.</p></div>
+    <div class="bloco"><h3>Want to use it without installing anything?</h3><p class="mut"><a href="#estrada">The road on this page</a> shows how old you’ll be on each date. To make a plan, use the “Copy the plan prompt” button at the top of this section.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">You can get the whole project for free at <a href="https://github.com/inematds/estrada-2036" target="_blank" rel="noopener">https://github.com/inematds/estrada-2036</a>. It’s open source and comes without an installer.</p></div>
+    <div class="bloco"><h3>Is there a technical setup guide?</h3><p class="mut">The <a href="https://github.com/inematds/estrada-2036/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">README</a> walks you through setup. To build your own version with different dates, see <a href="https://github.com/inematds/estrada-2036/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a>.</p></div>
   </div>
 </div></section>
+
+<script type="text/plain" id="planoTxt">Help me put together a 12-month plan based on dates people have given for AI milestones through 2036.
+
+WHERE TO FIND THE DATES
+Read https://raw.githubusercontent.com/inematds/estrada-2036/main/estrada.json (or the file I attached).
+If you can’t read it, stop and tell me. Don’t rely on memory.
+Use only the dates in that file. For each date, give its type (measured, forecast, target, or plan), who gave it, and when.
+A forecast is a prediction. A plan only happens if it’s adopted. Don’t make up numbers, dates, sources, job openings, or salaries.
+If I ask something the file doesn’t answer, say "I don’t know."
+
+PART 1: QUESTIONS
+Ask one question at a time and wait for my answer. I can skip any question.
+1. What year were you born?
+2. What do you do in a typical workweek? List 5 to 10 tasks.
+3. Which of those tasks can you do entirely on a computer? Which require you to be there in person?
+4. Who lives with you or depends on you, and what year was each person born?
+5. If your income stopped today, how many months could you cover your expenses? (less than 1, 1 to 3, 3 to 6, more than 6, or prefer not to say)
+6. How many hours can you realistically set aside for this each week?
+7. What do you want to hold on to no matter what happens?
+
+PART 2: MY ROAD
+Show me a table for 2027 through 2036 with the year, my age, the ages of the people I live with, and up to two dates from the file
+that could affect the life I described. If the file has no dates for a year, write "no date on this list."
+
+PART 3: THE 12-MONTH PLAN
+Give me one action per month, starting next month. Use four lines for each month:
+- What I can do in the time I said I have.
+- How I’ll know I’m done, with something I can show someone.
+- Which date on the road the action is based on, along with its type and who gave it.
+- Why it’s worth doing even if the date turns out to be wrong.
+Rules: Start with the easiest action. Every action must be doable without buying a course or paying for a tool. No investment
+advice. If I have less than three months of expenses saved, use the first three months to address that before starting anything else.
+
+PART 4: WRAP-UP
+1. Tell me the one thing I should do this week.
+2. Give me the next two dates to check and the sign that each event has happened. Use the "sinal" field in the file.
+3. Ask me what I’d change about the plan. Make those changes and give me a final version ready to print.
+
+Write in plain Portuguese. Avoid jargon and exaggeration. Start with question 1.</script>
 
 <!-- ========== VÍDEO ========== -->
 <section id="video"><div class="wrap">
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <p class="kicker">Video</p>
-  <h2>The video for this road is coming soon</h2>
-  <p class="sub">We’re working on it. In the meantime, tap "Play by itself" on <a href="#estrada">your road</a> and watch ten years go by on the same street.</p>
+  <h2>The video for this road will appear here</h2>
+  <figure class="print" style="max-width:860px"><img src="../assets/anos/2036.jpg" alt="The same street in 2036: a painted house, a tree in bloom, and an office chair covered in plants" loading="lazy" width="1400" height="788"><figcaption>Coming soon.</figcaption></figure>
+  <p class="sub">The video is in production. In the meantime, tap "Play by itself" <a href="#estrada">on your road</a> and watch ten years go by on the same street.</p>
 </div></section>
 
 <!-- ========== MEDIDO ========== -->
@@ -668,12 +713,12 @@
   <p class="kicker">Measured</p>
   <h2>What we checked for this page</h2>
   <div class="numeros">
-    <div class="numero"><b>17</b><span>dates on the list: 1 measured, 11 forecasts, 3 targets, and 2 plans. We read the source for each one.</span></div>
-    <div class="numero"><b>7 of 17</b><span>already had a change in date, number, or promise. The page shows both the original and the update.</span></div>
-    <div class="numero"><b>1</b><span>deadline was missed: the Moon landing scheduled for September 2026.</span></div>
-    <div class="numero"><b>14 of 14</b><span>automated tests passed on December 12, 2026. One of them compares this page with the list of dates.</span></div>
+    <div class="numero"><b>17</b><span>dates on the list: 1 measured result, 11 forecasts, 3 targets, and 2 plans. We read the source for each one.</span></div>
+    <div class="numero"><b>7 out of 17</b><span>already had a change to the date, the numbers, or the promise. This page shows the original and updated versions.</span></div>
+    <div class="numero"><b>0 out of 1</b><span>deadlines met so far. The only deadline that has passed was for the September 2026 Moon landing, which was delayed.</span></div>
+    <div class="numero"><b>14 of 14</b><span>automated tests passed on December 12, 2026, including one that checks this page against the list of dates.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Main sources: <a href="https://epoch.ai/publications/the-plunging-price-of-thought" target="_blank" rel="noopener">Epoch AI</a>, <a href="https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/" target="_blank" rel="noopener">Fortune (Suleyman)</a>, <a href="https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in" target="_blank" rel="noopener">AI Futures Project</a>, <a href="https://www.nasa.gov/event/artemis-iv/" target="_blank" rel="noopener">NASA</a>, <a href="https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/" target="_blank" rel="noopener">Fortune (Musk)</a>, and <a href="https://ai-2040.com/footnotes" target="_blank" rel="noopener">AI 2040: Plan A</a>. All are in English. Each date’s card links to its source under “How to tell if it happened.”</p>
+  <p class="sub" style="font-size:.93rem">Main sources (all in English) include <a href="https://epoch.ai/publications/the-plunging-price-of-thought" target="_blank" rel="noopener">Epoch AI</a>, <a href="https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/" target="_blank" rel="noopener">Fortune (Suleyman)</a>, <a href="https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in" target="_blank" rel="noopener">AI Futures Project</a>, <a href="https://www.nasa.gov/event/artemis-iv/" target="_blank" rel="noopener">NASA</a>, <a href="https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/" target="_blank" rel="noopener">Fortune (Musk)</a>, and <a href="https://ai-2040.com/footnotes" target="_blank" rel="noopener">AI 2040: Plan A</a>. For each of the 17 dates, select the name <a href="#tabela">in the table</a> to open the source.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -721,17 +766,17 @@
 
 <script>
 /* Textos da interface (traduzidos nas versões en/ e es/) */
-var T={temaClaro:'Light theme',temaEscuro:'Dark theme',copiado:'Copied',avisoCopiado:'Request copied.',selecione:'Select the text and copy it',pausar:'Pause',repetir:'Replay',
+var T={temaClaro:'Light theme',temaEscuro:'Dark theme',copiado:'Copied',avisoCopiado:'Prompt copied.',selecione:'Select and copy the text',pausar:'Pause',repetir:'Replay',
   trimestres:['Today: $100','3 months later: $53','6 months later: $28','9 months later: $15','1 year later: $8'],
   lua:['Scheduled: September 2026','Now: early 2028'],zero:'$0',mil:'${n},000'};
 window.ESTRADA_T={lang:'en-US',
   tipos:{'MEDIDO':'Measured','PREVISÃO':'Forecast','META':'Target','PLANO':'Plan'},
-  semIdade:'How old will you be in {a}?',voce:'You turn {i} in {a}.',outro:'{nome}: {i}.',outroNome:'Who’s with you',
+  semIdade:'How old will you be in {a}?',voce:'You turn {i} in {a}.',outro:'{nome}: {i}.',outroNome:'Your family member',
   ano1:'1',anosN:'{n}',menos1:'under 1',
-  disse:'{quem}, {data}',faixa:'Time frame: {f}',agora:'Do this now:',mais:'How to tell if it happened',cuidado:'Watch out:',sinal:'The sign:',mudou:'What’s changed:',mudouT:'Before: {antes}. Now: {agora}.',fonte:'View source',
-  vazio:'No one on this list set a date for {a}. It’s a good year to look back at earlier dates.',aberta:'There’s still time:',
-  alt:'The same street in {a}',andar:'Play by itself',parar:'Stop',invalido:'Enter a four-digit year, like 1988.',
-  copiada:'Road copied. Paste it anywhere.',copiaErro:'Copying failed in this browser.',copiaTit:'My road to 2036',copiaFim:'A forecast is not a fact. Dates and sources: https://inematds.github.io/estrada-2036/guia/en/'};
+  disse:'{quem}, {data}',faixa:'Time frame: {f}',agora:'Do this now:',mais:'Source, caveat, and sign',cuidado:'Keep in mind:',sinal:'The sign:',mudou:'Already changed:',mudouT:'Before: {antes}. Now: {agora}.',fonte:'Open the source',
+  vazio:'No one on this list set a date for {a}. It’s a good year to look back at what’s already happened.',aberta:'Still within the time frame:',
+  alt:'The same street in {a}',andar:'Play by itself',parar:'Stop',planoOk:'Copied. Now paste it into your AI chat.',invalido:'Enter a four-digit year between 1916 and 2026.',
+  copiada:'Road copied. Paste it anywhere.',copiaErro:'Could not copy in this browser.',copiaTit:'My road to 2036',copiaFim:'A forecast is not a fact. Dates and sources: https://inematds.github.io/estrada-2036/guia/en/'};
 </script>
 <script>
 (function(){

@@ -74,7 +74,7 @@
       var ps = D.filter(function (p) { return p.ano === a; });
       if (!ps.length) lista.appendChild(no('p', 'e-vazio', fr(X.vazio, { a: a })));
       ps.forEach(function (p) { lista.appendChild(cartao(p)); });
-      var abertas = D.filter(function (p) { return p.ano < a && p.ate >= a; });
+      var abertas = D.filter(function (p) { return p.ano !== a && p.de <= a && p.ate >= a; });
       if (abertas.length) { var t = no('p', 'e-vazio', X.aberta + ' ' + abertas.map(function (p) { return p.titulo + ' (' + intervalo(p) + ')'; }).join('; ') + '.'); lista.appendChild(t); }
     }
     pintar();
@@ -83,14 +83,14 @@
   play.addEventListener('click', function () {
     if (timer) { parar(); return; }
     if (atual === 2036) ir(2027); play.textContent = X.parar;
-    timer = setInterval(function () { if (atual >= 2036) { parar(); return; } ir(atual + 1); }, reduz ? 4000 : 2600);
+    timer = setInterval(function () { if (atual >= 2036) { parar(); return; } ir(atual + 1); }, reduz ? 5000 : 3400);
   });
   [nasci, nasci2, nome2].forEach(function (c) { c.addEventListener('input', pintar); });
   el('e-form').addEventListener('submit', function (ev) {
     ev.preventDefault(); if (ler(nasci) === null) { erro.textContent = X.invalido; nasci.focus(); return; }
     nasci.blur(); pintar(); var r = box.querySelector('.e-tela').getBoundingClientRect();
     if (r.top > innerHeight * .5 || r.top < 0) box.querySelector('.e-tela').scrollIntoView({ behavior: reduz ? 'auto' : 'smooth', block: 'start' });
-    if (!timer) { ir(2027); play.click(); }
+    parar(); ir(2027);
   });
   function texto() {
     var l = [X.copiaTit, ''];
@@ -104,6 +104,13 @@
     document.body.appendChild(a); a.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} document.body.removeChild(a);
     function diz(b) { aviso.textContent = b ? X.copiada : X.copiaErro; setTimeout(function () { aviso.textContent = ''; }, 4000); }
     if (ok || !navigator.clipboard) diz(ok); else navigator.clipboard.writeText(texto()).then(function () { diz(true); }, function () { diz(false); });
+  });
+  var bp = el('copiarPlano'), ap = el('avisoPlano');
+  bp.addEventListener('click', function () {
+    var a = document.createElement('textarea'); a.value = el('planoTxt').textContent.trim(); a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.appendChild(a); a.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} document.body.removeChild(a);
+    function diz(b) { ap.textContent = b ? X.planoOk : X.copiaErro; }
+    if (ok || !navigator.clipboard) diz(ok); else navigator.clipboard.writeText(el('planoTxt').textContent.trim()).then(function () { diz(true); }, function () { diz(false); });
   });
   box.classList.add('pronta'); ir(2027);
 })();
