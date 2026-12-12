@@ -17,6 +17,8 @@ plan), quién la dio, cuándo, la fuente, la señal para comprobar si ocurrió y
 **https://inematds.github.io/estrada-2036/guia/es/**: escribe el año en que naciste y mira tu camino en el navegador.
 El año que escribas se queda en tu dispositivo.
 
+**🎬 Video:** [¿Cuántos años tendrás en 2036? Cuatro fechas de la IA, de 2027 a 2036](https://www.youtube.com/watch?v=_TngrkXyg7Y) (45 segundos, en portugués)
+
 - Plan de 12 meses con tu IA: [PROMPT.es.md](PROMPT.es.md)
 - Construye desde cero con otras fechas: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 - Ejemplo con una familia ficticia: [exemplo/estrada.md](exemplo/estrada.md) (en portugués) · [página](https://inematds.github.io/estrada-2036/exemplo/estrada.html)

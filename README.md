@@ -17,6 +17,8 @@ plano), quem falou, quando, a fonte, o sinal que prova e uma coisa para fazer ag
 **https://inematds.github.io/estrada-2036/guia/**: digite o ano em que nasceu e veja a sua estrada, no navegador.
 O ano que você digita não sai do seu aparelho.
 
+**🎬 Vídeo:** [Quantos anos você vai ter em 2036? 4 datas da IA, de 2027 até lá](https://www.youtube.com/watch?v=_TngrkXyg7Y) (45 segundos)
+
 - Plano de 12 meses com a sua IA: [PROMPT.md](PROMPT.md)
 - Construir do zero, com outras datas: [PLAYBOOK.md](PLAYBOOK.md)
 - Exemplo com uma família inventada: [exemplo/estrada.md](exemplo/estrada.md) · [página](https://inematds.github.io/estrada-2036/exemplo/estrada.html)
