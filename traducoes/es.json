@@ -9,7 +9,7 @@
  },
  "suleyman-tarefas": {
   "titulo": "La IA supera a las personas en muchas tareas de computadora",
-  "afirmacao": "La IA superará a las personas en muchas tareas digitales de oficina, quizá en la mayoría. Probablemente ocurra en 2027 y, según él, con seguridad a más tardar en 2028.",
+  "afirmacao": "Según Suleyman, la IA superaría a las personas en muchas tareas digitales de oficina, quizá en la mayoría. Probablemente ocurra en 2027 y, según él, con seguridad a más tardar en 2028.",
   "cautela": "Un empleo reúne varias tareas. Algunas seguirán a tu cargo.",
   "quem": "Mustafa Suleyman (Microsoft AI)",
   "sinal": "Pruebas independientes con tareas reales de oficina muestran que la IA supera a los profesionales en la mayoría de ellas.",
@@ -19,7 +19,7 @@
  },
  "aifp-pesquisador": {
   "titulo": "La IA empieza a investigar sobre IA mejor que las personas",
-  "afirmacao": "Es probable que en algún momento de 2027 aparezca una IA que investigue sobre IA mejor que las personas, si nadie frena su desarrollo a propósito.",
+  "afirmacao": "Para los autores, es probable que en algún momento de 2027 aparezca una IA que investigue sobre IA mejor que las personas, si nadie frena su desarrollo a propósito.",
   "cautela": "Los propios autores hicieron el cálculo con prisa y avisan que puede tener errores.",
   "quem": "AI Futures Project",
   "sinal": "Un laboratorio presenta pruebas de que reemplazaría a todos sus investigadores por IA.",
@@ -37,7 +37,7 @@
  },
  "usina-crane": {
   "titulo": "Una central nuclear vuelve a funcionar y le vende su energía a Microsoft",
-  "afirmacao": "El reactor de Three Mile Island que se apagó en 2019, hoy llamado Crane, volverá a operar en 2027. Microsoft ya firmó un contrato para comprar su energía durante 20 años.",
+  "afirmacao": "El reactor de Three Mile Island que se apagó en 2019, hoy llamado Crane, debería volver a operar en 2027, según la empresa. Microsoft ya firmó un contrato para comprar su energía durante 20 años.",
   "cautela": "La empresa espera reabrir la central, que sigue parada. Por ahora, el único contrato firmado es el de compra de energía.",
   "quem": "Constellation",
   "sinal": "Constellation anuncia que la central Crane volvió a suministrar energía a la red eléctrica.",
@@ -65,7 +65,7 @@
  },
  "kurzweil-2029": {
   "titulo": "La IA iguala a una persona en cualquier tarea mental",
-  "afirmacao": "A más tardar en 2029, la IA podrá hacer cualquier tarea mental que haga una persona instruida. Kurzweil lleva señalando 2029 desde 1999 y reafirmó la fecha en 2024.",
+  "afirmacao": "Según Kurzweil, a más tardar en 2029 la IA podría hacer cualquier tarea mental que haga una persona instruida. Lleva señalando 2029 desde 1999 y reafirmó la fecha en 2024.",
   "cautela": "No hay una sola prueba que todos acepten para saber si esto ocurrió.",
   "quem": "Ray Kurzweil",
   "sinal": "Expertos que antes no estaban de acuerdo coinciden en que la IA alcanzó ese nivel.",
@@ -73,7 +73,7 @@
  },
  "hassabis-2030": {
   "titulo": "La IA general llega alrededor de 2030",
-  "afirmacao": "La inteligencia artificial general podrá hacer tareas mentales tan bien como una persona o mejor. Llegará en \"2030, un año antes o después\".",
+  "afirmacao": "La inteligencia artificial general podrá hacer tareas mentales tan bien como una persona o mejor. Hassabis calcula que llegará en \"2030, un año antes o después\".",
   "cautela": "Él dijo \"tal vez\". La fecha es una estimación suya.",
   "quem": "Demis Hassabis (Google DeepMind)",
   "sinal": "Un sistema aprende un trabajo nuevo desde cero y lo hace tan bien como una persona. Laboratorios rivales lo confirman.",
@@ -91,7 +91,7 @@
  },
  "marte-starship": {
   "titulo": "Un cohete aterriza en Marte sin nadie a bordo",
-  "afirmacao": "Es probable que SpaceX haga aterrizar la nave Starship en Marte en cinco o seis años. El primer aterrizaje sería sin tripulación.",
+  "afirmacao": "Según Musk, es probable que SpaceX haga aterrizar la nave Starship en Marte en cinco o seis años. El primer aterrizaje sería sin tripulación.",
   "cautela": "Dijo \"probablemente\" y \"espero que sí\". Antes había dado una fecha mucho más cercana.",
   "quem": "Elon Musk (SpaceX)",
   "sinal": "Imágenes de la nave entera y de pie sobre la superficie de Marte.",
@@ -101,7 +101,7 @@
  },
  "renda-epica": {
   "titulo": "Un ingreso \"épico\" para todos",
-  "afirmacao": "Habrá un \"ingreso épico universal\" en cinco a diez años, entre 2031 y 2036. Los robots harán el trabajo.",
+  "afirmacao": "Según Musk, habría un \"ingreso épico universal\" en cinco a diez años, entre 2031 y 2036. Los robots harían el trabajo.",
   "cautela": "No dijo cuánto sería ni quién pagaría. Fortune recuerda que Musk lleva una década revisando esta predicción.",
   "quem": "Elon Musk",
   "sinal": "Un país aprueba una ley para pagar ese ingreso a todos. La ley fija el monto y de dónde saldrá el dinero.",
@@ -118,7 +118,7 @@
   "acao": "Pregunta a tus candidatos qué proponen para quienes pierdan ingresos por la IA. Para que un plan se haga realidad, hacen falta votos."
  },
  "plano-a-2035": {
-  "titulo": "US$ 1 millón por persona, según el mismo plan",
+  "titulo": "US$ 1 millón al año, si se adopta el plan en Estados Unidos",
   "afirmacao": "Según el mismo plan, en 2035 el dividendo llegaría a unos US$ 1 millón al año para cada persona mayor de 16 años en Estados Unidos.",
   "cautela": "Sigue siendo una propuesta. Para el resto del mundo, el mismo cálculo da cerca de US$ 9 000 por persona.",
   "quem": "AI Futures Project (\"AI 2040: Plan A\")",
@@ -143,7 +143,7 @@
  },
  "singularidade-2045": {
   "titulo": "La singularidad",
-  "afirmacao": "En 2045, las personas y las máquinas se unen y la inteligencia se multiplica. Kurzweil lo plantea en el libro que publicó en 2005.",
+  "afirmacao": "Según Kurzweil, en 2045 las personas y las máquinas se unirían y la inteligencia se multiplicaría. Lo plantea en el libro que publicó en 2005.",
   "cautela": "Queda fuera del plazo de esta lista. Aparece aquí para mostrar qué podría venir después.",
   "quem": "Ray Kurzweil",
   "sinal": "No hay acuerdo sobre cómo medirlo.",

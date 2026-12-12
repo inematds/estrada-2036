@@ -9,7 +9,7 @@
  },
  "suleyman-tarefas": {
   "titulo": "AI outperforms people at many computer tasks",
-  "afirmacao": "AI outperforms people at many office tasks done on a computer, perhaps most of them. He says this will probably happen in 2027 and definitely by 2028.",
+  "afirmacao": "According to Suleyman, AI will outperform people at many office tasks done on a computer, perhaps most of them. He says this will probably happen in 2027 and definitely by 2028.",
   "cautela": "A job includes many tasks. Some will still be yours to do.",
   "quem": "Mustafa Suleyman (Microsoft AI)",
   "sinal": "Independent tests using real office tasks show that AI does better than professionals on most of them.",
@@ -19,7 +19,7 @@
  },
  "aifp-pesquisador": {
   "titulo": "AI gets better than people at researching AI",
-  "afirmacao": "An AI system that does AI research better than people will probably arrive sometime in 2027 if no one deliberately slows progress.",
+  "afirmacao": "The authors think an AI system that does AI research better than people will probably arrive sometime in 2027 if no one deliberately slows progress.",
   "cautela": "The authors made this estimate in a hurry and warn that it could be wrong.",
   "quem": "AI Futures Project",
   "sinal": "A lab shows evidence that it could replace all its human researchers with AI.",
@@ -37,7 +37,7 @@
  },
  "usina-crane": {
   "titulo": "A nuclear plant restarts and sells its power to Microsoft",
-  "afirmacao": "The Three Mile Island reactor that shut down in 2019 is now called Crane. It is set to restart in 2027. Microsoft has signed a deal to buy its power for 20 years.",
+  "afirmacao": "The Three Mile Island reactor that shut down in 2019 is now called Crane. The company expects to restart it in 2027. Microsoft has signed a deal to buy its power for 20 years.",
   "cautela": "The plant is still shut down. The restart date is the company's target. The signed contract covers the power purchase.",
   "quem": "Constellation",
   "sinal": "Constellation announces that the Crane plant is sending power to the grid again.",
@@ -65,7 +65,7 @@
  },
  "kurzweil-2029": {
   "titulo": "AI matches people at any mental task",
-  "afirmacao": "By 2029, AI can do any mental task an educated person can do. He first gave that date in 1999 and stood by it in 2024.",
+  "afirmacao": "Kurzweil predicts that by 2029 AI will be able to do any mental task an educated person can do. He first gave that date in 1999 and stood by it in 2024.",
   "cautela": "Experts have yet to agree on a single test for this milestone.",
   "quem": "Ray Kurzweil",
   "sinal": "Experts who once disagreed now agree that AI has reached this level.",
@@ -91,7 +91,7 @@
  },
  "marte-starship": {
   "titulo": "A rocket lands on Mars with no one on board",
-  "afirmacao": "SpaceX will probably land its Starship spacecraft on Mars in five or six years. The first landing will be uncrewed.",
+  "afirmacao": "According to Musk, SpaceX will probably land its Starship spacecraft on Mars in five or six years. The first landing will be uncrewed.",
   "cautela": "He said \"probably\" and \"I hope so.\" He had previously given a much earlier date.",
   "quem": "Elon Musk (SpaceX)",
   "sinal": "Images show the spacecraft intact and upright on the surface of Mars.",
@@ -101,7 +101,7 @@
  },
  "renda-epica": {
   "titulo": "\"Epic\" income for everyone",
-  "afirmacao": "A \"universal epic income\" arrives in five to ten years, between 2031 and 2036, with robots doing the work.",
+  "afirmacao": "Musk predicts that a \"universal epic income\" will arrive in five to ten years, between 2031 and 2036, with robots doing the work.",
   "cautela": "The amount and who would pay are still unclear. Fortune points out that he has been revising this prediction for a decade.",
   "quem": "Elon Musk",
   "sinal": "A country passes a law to pay everyone this income. The law sets the amount and says where the money will come from.",
@@ -118,7 +118,7 @@
   "acao": "Ask your candidates what they would do for people who lose income because of AI. Your vote helps decide which plans become policy."
  },
  "plano-a-2035": {
-  "titulo": "$1 million per person under the same plan",
+  "titulo": "$1 million a year, if the plan is adopted in the United States",
   "afirmacao": "Under the same plan, the dividend would reach about $1 million a year in 2035 for each person over 16 in the United States.",
   "cautela": "This is still a proposal. The same calculation gives about $9,000 per person for the rest of the world.",
   "quem": "AI Futures Project (\"AI 2040: Plan A\")",
@@ -143,7 +143,7 @@
  },
  "singularidade-2045": {
   "titulo": "The singularity",
-  "afirmacao": "In 2045, people and machines merge, multiplying intelligence. He describes this in a book he published in 2005.",
+  "afirmacao": "Kurzweil predicts that in 2045 people and machines will merge, multiplying intelligence. He describes this in a book he published in 2005.",
   "cautela": "This falls beyond the end of the timeline. It gives you a sense of where things might be headed.",
   "quem": "Ray Kurzweil",
   "sinal": "No one has agreed on how to measure it.",

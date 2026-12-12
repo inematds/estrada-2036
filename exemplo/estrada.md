@@ -12,7 +12,7 @@ Em casa: Davi, 12, Célia, 72.
 
 ### [PREVISÃO] A IA passa as pessoas em muitas tarefas de computador
 
-A IA supera o nível humano em muitas, talvez na maioria, das tarefas digitais de escritório: provavelmente em 2027, com certeza até 2028.
+Segundo Suleyman, a IA supera o nível humano em muitas, talvez na maioria, das tarefas digitais de escritório. Para ele, provavelmente em 2027 e, com certeza, até 2028.
 
 - **Quem disse:** Mustafa Suleyman (Microsoft AI), 07/12/2026. [Fonte](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/)
 - **Cuidado:** Tarefa não é emprego: um emprego junta várias tarefas, e algumas continuam com você.
@@ -22,7 +22,7 @@ A IA supera o nível humano em muitas, talvez na maioria, das tarefas digitais d
 
 ### [PREVISÃO] A IA passa a pesquisar IA melhor que as pessoas
 
-Um pesquisador de IA sobre-humano provavelmente chega em algum momento de 2027, se ninguém frear de propósito.
+Para os autores, um pesquisador de IA sobre-humano provavelmente chega em algum momento de 2027, se ninguém frear de propósito.
 
 - **Quem disse:** AI Futures Project, 10/11/2026. [Fonte](https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in)
 - **Cuidado:** É a conta dos próprios autores, feita às pressas, e eles avisam que pode ter erro.
@@ -41,7 +41,7 @@ Os autores dão de 35% a 65% de chance de existir, antes de 2028, uma IA capaz d
 
 ### [META] Uma usina nuclear volta a funcionar, com a energia vendida à Microsoft
 
-O reator de Three Mile Island desligado em 2019, hoje chamado Crane, volta a operar em 2027. A Microsoft já assinou a compra da energia por 20 anos.
+O reator de Three Mile Island desligado em 2019, hoje chamado Crane, deve voltar a operar em 2027, segundo a empresa. A Microsoft já assinou a compra da energia por 20 anos.
 
 - **Quem disse:** Constellation, 13/08/2026. [Fonte](https://www.ans.org/news/2026-08-13/article-8291/secondquarter-updates-from-constellation-new-ppas-crane-restart-and-more/)
 - **Cuidado:** A volta é meta da empresa, e a usina ainda está parada. Só a compra da energia é contrato assinado.
@@ -82,7 +82,7 @@ Em casa: Davi, 14, Célia, 74.
 
 ### [PREVISÃO] A IA iguala uma pessoa em qualquer tarefa da mente
 
-Até 2029, a IA faz qualquer tarefa mental que uma pessoa instruída faz. Ele aponta 2029 desde 1999 e reafirmou a data em 2024.
+Segundo Kurzweil, até 2029 a IA faz qualquer tarefa mental que uma pessoa instruída faz. Ele aponta 2029 desde 1999 e reafirmou a data em 2024.
 
 - **Quem disse:** Ray Kurzweil, 1999. [Fonte](https://garymarcus.substack.com/p/clarification-from-ray-kurzweil)
 - **Cuidado:** Não há um teste único aceito por todos para dizer que isso aconteceu.
@@ -97,7 +97,7 @@ Em casa: Davi, 15, Célia, 75.
 
 ### [PREVISÃO] A IA geral chega por volta de 2030
 
-A inteligência artificial geral, que faz as tarefas da mente no nível de uma pessoa ou acima, chega em "2030, mais ou menos um ano".
+Hassabis calcula que a inteligência artificial geral, que faz as tarefas da mente no nível de uma pessoa ou acima, chega em "2030, mais ou menos um ano".
 
 - **Quem disse:** Demis Hassabis (Google DeepMind), 2026. [Fonte](https://decrypt.co/370080/google-deepmind-agi-coming)
 - **Cuidado:** Ele disse "talvez". É uma estimativa, não uma promessa da empresa.
@@ -120,7 +120,7 @@ Em casa: Davi, 16, Célia, 76.
 
 ### [PREVISÃO] Um foguete pousa em Marte, sem ninguém dentro
 
-A SpaceX provavelmente pousa a nave Starship em Marte em cinco ou seis anos, primeiro sem pessoas.
+Segundo Musk, a SpaceX provavelmente pousa a nave Starship em Marte em cinco ou seis anos, primeiro sem pessoas.
 
 - **Quem disse:** Elon Musk (SpaceX), 06/12/2026. [Fonte](https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/)
 - **Cuidado:** Ele disse "provavelmente" e "espero que sim". E já tinha marcado uma data bem mais cedo.
@@ -130,7 +130,7 @@ A SpaceX provavelmente pousa a nave Starship em Marte em cinco ou seis anos, pri
 
 ### [PREVISÃO] Renda "épica" para todo mundo
 
-Uma "renda épica universal" chega em cinco a dez anos, ou seja, entre 2031 e 2036, com os robôs fazendo o trabalho.
+Segundo Musk, uma "renda épica universal" chega em cinco a dez anos, ou seja, entre 2031 e 2036, com os robôs fazendo o trabalho.
 
 - **Quem disse:** Elon Musk, 06/12/2026. [Fonte](https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/)
 - **Cuidado:** Ele não disse o valor nem quem paga. A Fortune lembra que ele revisa essa previsão há uma década.
@@ -179,7 +179,7 @@ Em casa: Davi, 20, Célia, 80.
 
 Marco da idade: Davi: 20 anos redondos; Célia: 80 anos redondos.
 
-### [PLANO] US$ 1 milhão por pessoa, no mesmo plano
+### [PLANO] US$ 1 milhão por ano, se o plano for adotado nos Estados Unidos
 
 No mesmo plano, o dividendo chegaria a cerca de US$ 1 milhão por ano, em 2035, para cada pessoa com mais de 16 anos nos Estados Unidos.
 

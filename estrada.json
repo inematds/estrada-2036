@@ -24,7 +24,7 @@
     {
       "id": "suleyman-tarefas", "de": 2027, "ate": 2028, "tipo": "PREVISÃO", "tema": "trabalho",
       "titulo": "A IA passa as pessoas em muitas tarefas de computador",
-      "afirmacao": "A IA supera o nível humano em muitas, talvez na maioria, das tarefas digitais de escritório: provavelmente em 2027, com certeza até 2028.",
+      "afirmacao": "Segundo Suleyman, a IA supera o nível humano em muitas, talvez na maioria, das tarefas digitais de escritório. Para ele, provavelmente em 2027 e, com certeza, até 2028.",
       "cautela": "Tarefa não é emprego: um emprego junta várias tarefas, e algumas continuam com você.",
       "quem": "Mustafa Suleyman (Microsoft AI)", "dito_em": "2026-12-07",
       "fonte": "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
@@ -40,7 +40,7 @@
     {
       "id": "aifp-pesquisador", "de": 2027, "ate": 2027, "tipo": "PREVISÃO", "tema": "trabalho",
       "titulo": "A IA passa a pesquisar IA melhor que as pessoas",
-      "afirmacao": "Um pesquisador de IA sobre-humano provavelmente chega em algum momento de 2027, se ninguém frear de propósito.",
+      "afirmacao": "Para os autores, um pesquisador de IA sobre-humano provavelmente chega em algum momento de 2027, se ninguém frear de propósito.",
       "cautela": "É a conta dos próprios autores, feita às pressas, e eles avisam que pode ter erro.",
       "quem": "AI Futures Project", "dito_em": "2026-11-10",
       "fonte": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/aifp-looks-like-the-intelligence-explosion-will-happen-in",
@@ -67,7 +67,7 @@
     {
       "id": "usina-crane", "de": 2027, "ate": 2027, "tipo": "META", "tema": "mundo",
       "titulo": "Uma usina nuclear volta a funcionar, com a energia vendida à Microsoft",
-      "afirmacao": "O reator de Three Mile Island desligado em 2019, hoje chamado Crane, volta a operar em 2027. A Microsoft já assinou a compra da energia por 20 anos.",
+      "afirmacao": "O reator de Three Mile Island desligado em 2019, hoje chamado Crane, deve voltar a operar em 2027, segundo a empresa. A Microsoft já assinou a compra da energia por 20 anos.",
       "cautela": "A volta é meta da empresa, e a usina ainda está parada. Só a compra da energia é contrato assinado.",
       "quem": "Constellation", "dito_em": "2026-08-13",
       "fonte": "https://www.ans.org/news/2026-08-13/article-8291/secondquarter-updates-from-constellation-new-ppas-crane-restart-and-more/",
@@ -110,7 +110,7 @@
     {
       "id": "kurzweil-2029", "de": 2029, "ate": 2029, "tipo": "PREVISÃO", "tema": "trabalho",
       "titulo": "A IA iguala uma pessoa em qualquer tarefa da mente",
-      "afirmacao": "Até 2029, a IA faz qualquer tarefa mental que uma pessoa instruída faz. Ele aponta 2029 desde 1999 e reafirmou a data em 2024.",
+      "afirmacao": "Segundo Kurzweil, até 2029 a IA faz qualquer tarefa mental que uma pessoa instruída faz. Ele aponta 2029 desde 1999 e reafirmou a data em 2024.",
       "cautela": "Não há um teste único aceito por todos para dizer que isso aconteceu.",
       "quem": "Ray Kurzweil", "dito_em": "1999",
       "fonte": "https://garymarcus.substack.com/p/clarification-from-ray-kurzweil",
@@ -122,7 +122,7 @@
     {
       "id": "hassabis-2030", "de": 2029, "ate": 2031, "centro": 2030, "tipo": "PREVISÃO", "tema": "trabalho",
       "titulo": "A IA geral chega por volta de 2030",
-      "afirmacao": "A inteligência artificial geral, que faz as tarefas da mente no nível de uma pessoa ou acima, chega em \"2030, mais ou menos um ano\".",
+      "afirmacao": "Hassabis calcula que a inteligência artificial geral, que faz as tarefas da mente no nível de uma pessoa ou acima, chega em \"2030, mais ou menos um ano\".",
       "cautela": "Ele disse \"talvez\". É uma estimativa, não uma promessa da empresa.",
       "quem": "Demis Hassabis (Google DeepMind)", "dito_em": "2026",
       "fonte": "https://decrypt.co/370080/google-deepmind-agi-coming",
@@ -149,7 +149,7 @@
     {
       "id": "marte-starship", "de": 2031, "ate": 2032, "tipo": "PREVISÃO", "tema": "mundo",
       "titulo": "Um foguete pousa em Marte, sem ninguém dentro",
-      "afirmacao": "A SpaceX provavelmente pousa a nave Starship em Marte em cinco ou seis anos, primeiro sem pessoas.",
+      "afirmacao": "Segundo Musk, a SpaceX provavelmente pousa a nave Starship em Marte em cinco ou seis anos, primeiro sem pessoas.",
       "cautela": "Ele disse \"provavelmente\" e \"espero que sim\". E já tinha marcado uma data bem mais cedo.",
       "quem": "Elon Musk (SpaceX)", "dito_em": "2026-12-06",
       "fonte": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
@@ -165,7 +165,7 @@
     {
       "id": "renda-epica", "de": 2031, "ate": 2036, "tipo": "PREVISÃO", "tema": "dinheiro",
       "titulo": "Renda \"épica\" para todo mundo",
-      "afirmacao": "Uma \"renda épica universal\" chega em cinco a dez anos, ou seja, entre 2031 e 2036, com os robôs fazendo o trabalho.",
+      "afirmacao": "Segundo Musk, uma \"renda épica universal\" chega em cinco a dez anos, ou seja, entre 2031 e 2036, com os robôs fazendo o trabalho.",
       "cautela": "Ele não disse o valor nem quem paga. A Fortune lembra que ele revisa essa previsão há uma década.",
       "quem": "Elon Musk", "dito_em": "2026-12-06",
       "fonte": "https://fortune.com/2026/12/09/elon-musk-universal-epic-income-ubi-5-to-10-years/",
@@ -191,7 +191,7 @@
     },
     {
       "id": "plano-a-2035", "de": 2035, "ate": 2035, "tipo": "PLANO", "tema": "dinheiro",
-      "titulo": "US$ 1 milhão por pessoa, no mesmo plano",
+      "titulo": "US$ 1 milhão por ano, se o plano for adotado nos Estados Unidos",
       "afirmacao": "No mesmo plano, o dividendo chegaria a cerca de US$ 1 milhão por ano, em 2035, para cada pessoa com mais de 16 anos nos Estados Unidos.",
       "cautela": "Continua sendo plano. Para o resto do mundo, a mesma conta dá cerca de US$ 9 mil por pessoa.",
       "quem": "AI Futures Project (\"AI 2040: Plan A\")", "dito_em": "2026-07-09",
@@ -225,7 +225,7 @@
     {
       "id": "singularidade-2045", "de": 2045, "ate": 2045, "tipo": "PREVISÃO", "tema": "mundo",
       "titulo": "A singularidade",
-      "afirmacao": "Em 2045, pessoas e máquinas se juntam e a inteligência se multiplica. Está no livro que ele publicou em 2005.",
+      "afirmacao": "Segundo Kurzweil, em 2045 pessoas e máquinas se juntam e a inteligência se multiplica. Está no livro que ele publicou em 2005.",
       "cautela": "Fica depois do fim desta estrada. Entra só para você ver para onde ela aponta.",
       "quem": "Ray Kurzweil", "dito_em": "2005",
       "fonte": "https://en.wikipedia.org/wiki/Predictions_made_by_Ray_Kurzweil",
