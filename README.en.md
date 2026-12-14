@@ -20,6 +20,8 @@ Your birth year stays on your device.
 
 **🎬 Video:** [How old will you be in 2036? Four dates for AI, from 2027 to 2036](https://www.youtube.com/watch?v=_TngrkXyg7Y) (45 seconds, in Portuguese)
 
+**🎬 Video:** [$1 million per person in 2035? Are you included?](https://www.youtube.com/watch?v=T9HwioWdk6A) (43 seconds, in Portuguese)
+
 - Make a 12-month plan with your AI assistant: [PROMPT.en.md](PROMPT.en.md)
 - Build from scratch with different dates: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 - Example with a fictional family: [exemplo/estrada.md](exemplo/estrada.md) (in Portuguese) · [web page](https://inematds.github.io/estrada-2036/exemplo/estrada.html)
