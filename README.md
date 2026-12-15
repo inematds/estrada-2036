@@ -21,6 +21,8 @@ O ano que você digita não sai do seu aparelho.
 
 **🎬 Vídeo:** [US$ 1 milhão por pessoa em 2035? Você entra nessa conta?](https://www.youtube.com/watch?v=T9HwioWdk6A) (43 segundos)
 
+**🎬 Vídeo:** [Renda sem emprego até 2036? Quem prometeu, e o que já tem contrato](https://www.youtube.com/watch?v=NGaUAvkGERE) (3 min 27 s)
+
 - Plano de 12 meses com a sua IA: [PROMPT.md](PROMPT.md)
 - Construir do zero, com outras datas: [PLAYBOOK.md](PLAYBOOK.md)
 - Exemplo com uma família inventada: [exemplo/estrada.md](exemplo/estrada.md) · [página](https://inematds.github.io/estrada-2036/exemplo/estrada.html)
