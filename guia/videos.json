@@ -1,0 +1,35 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "_TngrkXyg7Y",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  },
+  {
+   "id": "T9HwioWdk6A",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  },
+  {
+   "id": "NGaUAvkGERE",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  }
+ ]
+}
